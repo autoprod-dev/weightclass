@@ -1,5 +1,18 @@
 [
   {
+    "id": "help-privacy",
+    "date": "2026-11-29",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Safer Help",
+    "body": {
+      "client": "WeightClass Help now reminds you never to type your password or login codes, and hides them if one slips in. Trial sign-up also says clearly that no card is needed.",
+      "coach": "WeightClass Help now hides passwords and login codes if a client types one. Sign-up shows each plan's price and says no card is needed to start."
+    }
+  },
+  {
     "id": "autoprod-ad-videos",
     "date": "2026-11-28",
     "roles": [
