@@ -1,5 +1,18 @@
 [
   {
+    "id": "tidy-up-v1239",
+    "date": "2026-11-29",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Behind-the-scenes tidy-up",
+    "body": {
+      "client": "Behind-the-scenes tidy-up for speed and reliability.",
+      "coach": "Behind-the-scenes tidy-up for speed and reliability."
+    }
+  },
+  {
     "id": "help-privacy",
     "date": "2026-11-29",
     "roles": [
