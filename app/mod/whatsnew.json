@@ -1,5 +1,18 @@
 [
   {
+    "id": "data-syncs-copy",
+    "date": "2026-11-29",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Your data syncs securely",
+    "body": {
+      "client": "A few lines of wording now say clearly that your data syncs securely to your account.",
+      "coach": "The sidebar and Settings no longer say data stays only on this device. Your data syncs securely to your account."
+    }
+  },
+  {
     "id": "tidy-up-v1239",
     "date": "2026-11-29",
     "roles": [
