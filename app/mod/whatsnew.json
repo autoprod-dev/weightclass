@@ -1,5 +1,16 @@
 [
   {
+    "id": "unknown-client-name",
+    "date": "2026-11-29",
+    "roles": [
+      "coach"
+    ],
+    "title": "Clearer names",
+    "body": {
+      "coach": "Clients without a name now show as Unknown client, so the dashboard no longer leaves a blank. A couple of leftover “on this phone” lines were also updated."
+    }
+  },
+  {
     "id": "data-syncs-copy",
     "date": "2026-11-29",
     "roles": [
