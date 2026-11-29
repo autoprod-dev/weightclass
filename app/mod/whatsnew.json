@@ -1,5 +1,18 @@
 [
   {
+    "id": "photos-2048",
+    "date": "2026-11-30",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Sharper photos",
+    "body": {
+      "coach": "New progress photos and chat photos now upload at up to 2048 pixels on the long edge, the right way up, and open full size when you tap them. Small previews are sharper too. Photos uploaded before this update stay at their original lower size and can't be made sharper, so ask the client to upload them again if you need a clear copy. Photos stay between you and that client only.",
+      "client": "New progress photos and chat photos now go to your coach at up to 2048 pixels, the right way up, so they look clear. Photos you sent before this update stay at their old size. Add them again if you want your coach to have a sharper copy. Your coach only, never other clients."
+    }
+  },
+  {
     "id": "first-client-checklist",
     "date": "2026-11-30",
     "roles": [
