@@ -1,5 +1,16 @@
 [
   {
+    "id": "sync-help-tidy-12319",
+    "date": "2026-11-30",
+    "roles": [
+      "coach"
+    ],
+    "title": "Faster sign-in on a new device, safer Help",
+    "body": {
+      "coach": "Signing in on a new phone or browser no longer re-sends logs you already saved. Passwords or codes typed into WeightClass Help are now hidden for coaches too. The low-resolution photo note shows the photo's real size."
+    }
+  },
+  {
     "id": "photos-lowres-note-all",
     "date": "2026-11-30",
     "roles": [
