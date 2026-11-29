@@ -1,5 +1,18 @@
 [
   {
+    "id": "coach-help-chat",
+    "date": "2026-11-30",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "WeightClass Help for coaches",
+    "body": {
+      "coach": "You can now message WeightClass Help from your dashboard or the Chat screen — the same place you open client chats. Ask a how-to question or report an app problem and attach a screenshot if you can. Common questions are answered straight away; anything else is picked up by us and we’ll reply in that thread. Your Help chat is private to you. Client reports stay in their own Help threads, which you cannot see.",
+      "client": "WeightClass Help in Chat is unchanged. Your reports still go to Autoprod, not to your coach’s client chat."
+    }
+  },
+  {
     "id": "photos-lowres-label",
     "date": "2026-11-30",
     "roles": [
