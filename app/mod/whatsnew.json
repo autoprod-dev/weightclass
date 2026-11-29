@@ -1,5 +1,16 @@
 [
   {
+    "id": "first-client-checklist",
+    "date": "2026-11-30",
+    "roles": [
+      "coach"
+    ],
+    "title": "Getting started checklist and trial reminders",
+    "body": {
+      "coach": "New coaches see a short checklist on the Dashboard: add your first client, send their app link, give them a program, log a first weigh-in and set up how clients pay you. Steps tick off by themselves and the list goes away when you are done (or tap Hide). In the last 3 days of a free trial you also get a reminder in the app and by email. Login and password emails now carry the WeightClass HQ logo."
+    }
+  },
+  {
     "id": "trial-once",
     "date": "2026-11-29",
     "roles": [
