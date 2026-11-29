@@ -1,5 +1,18 @@
 [
   {
+    "id": "neon-app-look",
+    "date": "2026-11-30",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "A more energised look",
+    "body": {
+      "coach": "The coach app has a darker, more energised look, with green streaks and a refreshed logo. Buttons, success ticks and error colours work the same way as before.",
+      "client": "Your app has a darker, more energised look, with green streaks and a refreshed logo. Buttons, success ticks and error colours work the same way as before."
+    }
+  },
+  {
     "id": "photos-2048",
     "date": "2026-11-30",
     "roles": [
