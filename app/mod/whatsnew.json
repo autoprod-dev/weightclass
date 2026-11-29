@@ -1,5 +1,18 @@
 [
   {
+    "id": "photos-lowres-label",
+    "date": "2026-11-30",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Blurry older photos are now labelled",
+    "body": {
+      "coach": "Progress photos saved by older versions of the app (before 27 Nov) were stored small, so they look blurry when enlarged and can't be made sharper. They now show a Low-res label, and the photo screen tells you when to ask the client for a new one. New photos are saved at full quality. Chat photo previews are sharper too.",
+      "client": "Photos saved by an older version of the app were stored at low quality, so they look blurry. If your latest photo is one of them, the Progress page now asks you to take a new one. New photos are saved at full quality."
+    }
+  },
+  {
     "id": "neon-app-look",
     "date": "2026-11-30",
     "roles": [
