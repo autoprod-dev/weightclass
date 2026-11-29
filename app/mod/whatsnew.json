@@ -1,5 +1,16 @@
 [
   {
+    "id": "photos-lowres-note-all",
+    "date": "2026-11-30",
+    "roles": [
+      "coach"
+    ],
+    "title": "Low-res note on every older photo",
+    "body": {
+      "coach": "When you open an older low-resolution progress photo full size, the note explaining why it looks blurry now shows for every one of them, including photos re-shared from a client's phone after 27 Nov."
+    }
+  },
+  {
     "id": "coach-help-chat",
     "date": "2026-11-30",
     "roles": [
