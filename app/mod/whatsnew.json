@@ -1,5 +1,18 @@
 [
   {
+    "id": "intl-12320",
+    "date": "2026-11-30",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Ready for clients in any country",
+    "body": {
+      "coach": "Client sign-up now picks up the client's country: phone numbers in international format, the right address fields, and lb and ft/in for US clients (still saved in kg and cm). Book me shows your packages in the currency you choose in Settings, with more currencies to pick from. Reminders, challenges and nudges follow each new client's own time zone. Clients who joined before this update keep Philippine time.",
+      "client": "Sign-up now asks for your country, so your phone number, address and units fit where you live. Dates in the app follow your own time zone."
+    }
+  },
+  {
     "id": "sync-help-tidy-12319",
     "date": "2026-11-30",
     "roles": [
