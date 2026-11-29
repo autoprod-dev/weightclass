@@ -1,5 +1,16 @@
 [
   {
+    "id": "trial-once",
+    "date": "2026-11-29",
+    "roles": [
+      "coach"
+    ],
+    "title": "One free trial",
+    "body": {
+      "coach": "The 7-day free trial is once per coach. If you cancel and subscribe again, you go straight to paid – there is no second trial."
+    }
+  },
+  {
     "id": "unknown-client-name",
     "date": "2026-11-29",
     "roles": [
