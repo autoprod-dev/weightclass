@@ -1,5 +1,18 @@
 [
   {
+    "id": "bizcard-12328",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Business accounts can add a card",
+    "body": {
+      "coach": "Business and gym accounts can now add a card from the Account page so their plan carries on after the free 30-day pilot. Nothing is charged during the pilot. Other plans are unchanged.",
+      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "business-12327",
     "date": "2026-12-02",
     "roles": [
