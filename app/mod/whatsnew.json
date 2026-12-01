@@ -1,5 +1,16 @@
 [
   {
+    "id": "companies-12322",
+    "date": "2026-12-01",
+    "roles": [
+      "coach"
+    ],
+    "title": "New Companies plan for multi-branch gyms",
+    "body": {
+      "coach": "A new Companies (multi-branch) plan is on the pricing page for gym groups. It is quoted from A$99 per branch per month, with volume discounts, a yearly invoice option and a 30-day pilot for one or two branches. Tap Contact us to send an enquiry \u2014 there is no card checkout for this plan."
+    }
+  },
+  {
     "id": "security-12321",
     "date": "2026-12-01",
     "roles": [
@@ -56,8 +67,8 @@
     ],
     "title": "WeightClass Help for coaches",
     "body": {
-      "coach": "You can now message WeightClass Help from your dashboard or the Chat screen — the same place you open client chats. Ask a how-to question or report an app problem and attach a screenshot if you can. Common questions are answered straight away; anything else is picked up by us and we’ll reply in that thread. Your Help chat is private to you. Client reports stay in their own Help threads, which you cannot see.",
-      "client": "WeightClass Help in Chat is unchanged. Your reports still go to Autoprod, not to your coach’s client chat."
+      "coach": "You can now message WeightClass Help from your dashboard or the Chat screen \u2014 the same place you open client chats. Ask a how-to question or report an app problem and attach a screenshot if you can. Common questions are answered straight away; anything else is picked up by us and we\u2019ll reply in that thread. Your Help chat is private to you. Client reports stay in their own Help threads, which you cannot see.",
+      "client": "WeightClass Help in Chat is unchanged. Your reports still go to Autoprod, not to your coach\u2019s client chat."
     }
   },
   {
@@ -118,7 +129,7 @@
     ],
     "title": "One free trial",
     "body": {
-      "coach": "The 7-day free trial is once per coach. If you cancel and subscribe again, you go straight to paid – there is no second trial."
+      "coach": "The 7-day free trial is once per coach. If you cancel and subscribe again, you go straight to paid \u2013 there is no second trial."
     }
   },
   {
@@ -129,7 +140,7 @@
     ],
     "title": "Clearer names",
     "body": {
-      "coach": "Clients without a name now show as Unknown client, so the dashboard no longer leaves a blank. A couple of leftover “on this phone” lines were also updated."
+      "coach": "Clients without a name now show as Unknown client, so the dashboard no longer leaves a blank. A couple of leftover \u201con this phone\u201d lines were also updated."
     }
   },
   {
@@ -210,8 +221,8 @@
     ],
     "title": "Brand Kit polish",
     "body": {
-      "coach": "The studio leaderboard now fills in after it loads, Brand Kit settings won’t overwrite a saved profile if the card was still blank, and a few booking, certification, and payment-receipt details are tidier — including Book me text that stays readable on a dark brand colour, and Mark paid refusing a zero amount.",
-      "client": "Share cards, the review stars, and Pay your coach are a little easier to use on a phone. Bank transfer references can include letters, and a receipt stays on screen if sending it doesn’t go through."
+      "coach": "The studio leaderboard now fills in after it loads, Brand Kit settings won\u2019t overwrite a saved profile if the card was still blank, and a few booking, certification, and payment-receipt details are tidier \u2014 including Book me text that stays readable on a dark brand colour, and Mark paid refusing a zero amount.",
+      "client": "Share cards, the review stars, and Pay your coach are a little easier to use on a phone. Bank transfer references can include letters, and a receipt stays on screen if sending it doesn\u2019t go through."
     }
   },
   {
@@ -223,8 +234,8 @@
     ],
     "title": "Coach Brand Kit (Studio)",
     "body": {
-      "coach": "Studio (and complimentary full-access accounts) can now publish a studio page that lists coaches under one gym brand, let clients add a home-screen app with your name and logo, run a studio leaderboard next to team challenges, and optionally hide “Powered by WeightClass”. Pro coaches see a locked preview and can unlock with Studio.",
-      "client": "If your coach is on Studio, you may see a studio leaderboard of first names and last-7-days workouts, and if you add the app to your home screen it can use their studio name and logo. “Powered by WeightClass” stays unless they have chosen to hide it."
+      "coach": "Studio (and complimentary full-access accounts) can now publish a studio page that lists coaches under one gym brand, let clients add a home-screen app with your name and logo, run a studio leaderboard next to team challenges, and optionally hide \u201cPowered by WeightClass\u201d. Pro coaches see a locked preview and can unlock with Studio.",
+      "client": "If your coach is on Studio, you may see a studio leaderboard of first names and last-7-days workouts, and if you add the app to your home screen it can use their studio name and logo. \u201cPowered by WeightClass\u201d stays unless they have chosen to hide it."
     }
   },
   {
@@ -237,7 +248,7 @@
     "title": "Coach Brand Kit (Pro)",
     "body": {
       "coach": "Pro and Studio (and complimentary full-access accounts) can now list packages and prices on the public profile, let a prospect Book me and join as a client (they pay you by GCash, Maya or bank transfer in the app), collect star reviews from real clients, send branded PB and weekly recap share cards, and set a custom welcome with onboarding questions. Growth coaches see a locked preview and can unlock with Pro. Starter and Growth share cards still use WeightClass branding.",
-      "client": "If your coach is on Pro or Studio, you can leave a star review on their public profile (no name is shown) and share a PB or weekly recap card with their logo. New clients may see a custom welcome and a few extra sign-up questions. Book me on a public profile brings you into the app as their client, where Pay your coach still uses GCash, Maya or bank transfer — no money moves through Autoprod."
+      "client": "If your coach is on Pro or Studio, you can leave a star review on their public profile (no name is shown) and share a PB or weekly recap card with their logo. New clients may see a custom welcome and a few extra sign-up questions. Book me on a public profile brings you into the app as their client, where Pay your coach still uses GCash, Maya or bank transfer \u2014 no money moves through Autoprod."
     }
   },
   {
@@ -250,7 +261,7 @@
     "title": "Coach Brand Kit (Growth)",
     "body": {
       "coach": "Growth, Pro and Studio (and complimentary full-access accounts) can now publish a public coach profile, apply a logo and brand colour to the client app, and share a transformations wall after each client agrees. Starter coaches see a locked preview and can unlock with Growth. Autoprod Admin can add a verified-coach badge after certifications are uploaded.",
-      "client": "If your coach has set a logo or brand colour, you'll see it in the app header and on the welcome screen. You can choose whether a before-and-after photo appears on their public profile — it's off until you agree, no name is shown, and you can turn it off any time."
+      "client": "If your coach has set a logo or brand colour, you'll see it in the app header and on the welcome screen. You can choose whether a before-and-after photo appears on their public profile \u2014 it's off until you agree, no name is shown, and you can turn it off any time."
     }
   },
   {
@@ -315,8 +326,8 @@
     ],
     "title": "Snap a meal photo",
     "body": {
-      "coach": "You and your clients can now snap a photo of a meal and we'll estimate the foods and macros. Check the amounts, then save — it goes on the shared food log.",
-      "client": "You can now snap a photo of your meal and we'll estimate the foods and macros. Check the amounts, then save — it goes on your food log for you and your coach."
+      "coach": "You and your clients can now snap a photo of a meal and we'll estimate the foods and macros. Check the amounts, then save \u2014 it goes on the shared food log.",
+      "client": "You can now snap a photo of your meal and we'll estimate the foods and macros. Check the amounts, then save \u2014 it goes on your food log for you and your coach."
     }
   },
   {
@@ -327,7 +338,7 @@
       "client"
     ],
     "title": "Rate the app",
-    "body": "You'll find Rate the app in Settings. It's one to five stars and an optional note, and it only appears as a prompt on a calm open – never in the middle of a workout."
+    "body": "You'll find Rate the app in Settings. It's one to five stars and an optional note, and it only appears as a prompt on a calm open \u2013 never in the middle of a workout."
   },
   {
     "id": "exercise-names",
@@ -347,7 +358,7 @@
       "client"
     ],
     "title": "Weekly progress reel",
-    "body": "On Progress, tap Make reel for a short recap of this week — sessions, weight change, PBs and up to two photos. It's made on your phone, so you can share or save it without uploading."
+    "body": "On Progress, tap Make reel for a short recap of this week \u2014 sessions, weight change, PBs and up to two photos. It's made on your phone, so you can share or save it without uploading."
   },
   {
     "id": "voice-cues",
@@ -455,7 +466,7 @@
     "title": "Progress photos go to your coach",
     "body": {
       "coach": "When a client adds a new progress photo, it now appears on their Photos tab automatically. Older photos still on their phone stay private until they tap Share with coach.",
-      "client": "New progress photos are shared with your coach automatically — your coach only, never other clients. Photos already on this phone stay private until you tap Share with coach."
+      "client": "New progress photos are shared with your coach automatically \u2014 your coach only, never other clients. Photos already on this phone stay private until you tap Share with coach."
     }
   },
   {
@@ -467,8 +478,8 @@
     ],
     "title": "Sharper progress photos",
     "body": {
-      "coach": "New progress photos from the client app are sent in a sharper size (about 1600 pixels on the long edge) so they stay clear on a phone and on the Photos tab. Photos already on your dashboard stay as they are — ask the client to re-upload, or tap Share with coach, for a sharper copy. Other clients never see them.",
-      "client": "New progress photos are sent to your coach in a sharper size — your coach only, never other clients. Photos you already shared stay as they are; add them again if you want a sharper copy on your coach’s dashboard."
+      "coach": "New progress photos from the client app are sent in a sharper size (about 1600 pixels on the long edge) so they stay clear on a phone and on the Photos tab. Photos already on your dashboard stay as they are \u2014 ask the client to re-upload, or tap Share with coach, for a sharper copy. Other clients never see them.",
+      "client": "New progress photos are sent to your coach in a sharper size \u2014 your coach only, never other clients. Photos you already shared stay as they are; add them again if you want a sharper copy on your coach\u2019s dashboard."
     }
   },
   {
@@ -480,7 +491,7 @@
     ],
     "title": "Help in Chat",
     "body": {
-      "client": "If something in the app isn’t working, open Chat and go to WeightClass Help. Describe the problem and attach a screenshot if you can. We’ll pick it up and get it fixed quickly. — Percy, WeightClass HQ Manager",
+      "client": "If something in the app isn\u2019t working, open Chat and go to WeightClass Help. Describe the problem and attach a screenshot if you can. We\u2019ll pick it up and get it fixed quickly. \u2014 Percy, WeightClass HQ Manager",
       "coach": "Clients can report an app problem in WeightClass Help, pinned at the top of their Chat. Those reports go to Autoprod, not to your client Chat. Training messages are unchanged."
     }
   }
