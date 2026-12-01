@@ -1,5 +1,18 @@
 [
   {
+    "id": "visitinsights-12324",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Privacy and reliability updates",
+    "body": {
+      "coach": "Behind-the-scenes updates. Our public website now also records, anonymously, how long visitors stay and which sections they look at, and ignores link-preview bots. Nothing changes in how you use the app.",
+      "client": "Behind-the-scenes updates. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "visitstats-12323",
     "date": "2026-12-02",
     "roles": [
