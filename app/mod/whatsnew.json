@@ -1,5 +1,18 @@
 [
   {
+    "id": "admininsights-12325",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Behind-the-scenes improvements",
+    "body": {
+      "coach": "Behind-the-scenes improvements to our own reporting. Nothing changes in how you use the app.",
+      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "visitinsights-12324",
     "date": "2026-12-02",
     "roles": [
