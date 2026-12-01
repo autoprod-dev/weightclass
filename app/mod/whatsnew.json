@@ -1,5 +1,18 @@
 [
   {
+    "id": "business-12327",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Business and gym sign-ups, and prices in your currency",
+    "body": {
+      "coach": "Gyms and businesses with several branches can now start a free 30-day pilot straight from the sign-up page and list their branches, which they can add to, edit or remove later from the Account page. Prices now follow your country: Philippine pesos, Australian dollars or US dollars, and you can change the currency yourself. Existing plans and prices are unchanged.",
+      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "surge-12326",
     "date": "2026-12-02",
     "roles": [
