@@ -1,5 +1,18 @@
 [
   {
+    "id": "surge-12326",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Smoother sign-ups at busy times",
+    "body": {
+      "coach": "Behind-the-scenes reliability improvements. When lots of people sign up at the same moment, new sign-ups now wait in a short queue and carry on automatically instead of showing an error. Nothing changes in how you use the app.",
+      "client": "Behind-the-scenes reliability improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "admininsights-12325",
     "date": "2026-12-02",
     "roles": [
