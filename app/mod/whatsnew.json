@@ -1,5 +1,18 @@
 [
   {
+    "id": "security-12321",
+    "date": "2026-12-01",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Security improvements",
+    "body": {
+      "coach": "Behind-the-scenes security improvements to help protect the app. Nothing changes in how you use it.",
+      "client": "Behind-the-scenes security improvements to help protect the app. Nothing changes in how you use it."
+    }
+  },
+  {
     "id": "intl-12320",
     "date": "2026-11-30",
     "roles": [
