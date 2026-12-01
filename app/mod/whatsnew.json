@@ -1,5 +1,18 @@
 [
   {
+    "id": "enforce-12329",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Sign-ups are better protected",
+    "body": {
+      "coach": "Every new sign-up now goes through the server-side check, and confirmation emails can go out faster at busy times. Nothing changes in how you sign in.",
+      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "bizcard-12328",
     "date": "2026-12-02",
     "roles": [
