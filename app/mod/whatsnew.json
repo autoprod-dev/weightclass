@@ -1,5 +1,18 @@
 [
   {
+    "id": "global-12334",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Clearer prices and payments, wherever you are",
+    "body": {
+      "coach": "Plan prices on the website are now listed in Australian dollars, and checkout charges you in your local currency. Inside the app you see the exact amount you'll pay before checkout, and you can now switch plans from Manage billing. Payment options for your clients match where you are. Nothing you've already saved changes.",
+      "client": "Payment wording now matches the options your coach has set up. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "locale-12333",
     "date": "2026-12-02",
     "roles": [
@@ -8,7 +21,7 @@
     ],
     "title": "Dates and prices fit where you are",
     "body": {
-      "coach": "Dates now follow your device's language and region, and visitors we can't place see Australian dollars instead of pesos. Visitors in the Philippines still see pesos. Nothing you've already saved changes.",
+      "coach": "Dates now follow your device's language and region, and visitors we can't place see Australian dollars. Nothing you've already saved changes.",
       "client": "Dates now follow your device's language and region."
     }
   },
@@ -86,7 +99,7 @@
     ],
     "title": "Business and gym sign-ups, and prices in your currency",
     "body": {
-      "coach": "Gyms and businesses with several branches can now start a free 30-day pilot straight from the sign-up page and list their branches, which they can add to, edit or remove later from the Account page. Prices now follow your country: Philippine pesos, Australian dollars or US dollars, and you can change the currency yourself. Existing plans and prices are unchanged.",
+      "coach": "Gyms and businesses with several branches can now start a free 30-day pilot straight from the sign-up page and list their branches, which they can add to, edit or remove later from the Account page. Prices now follow your country. Existing plans and prices are unchanged.",
       "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
     }
   },
@@ -175,7 +188,7 @@
     ],
     "title": "Ready for clients in any country",
     "body": {
-      "coach": "Client sign-up now picks up the client's country: phone numbers in international format, the right address fields, and lb and ft/in for US clients (still saved in kg and cm). Book me shows your packages in the currency you choose in Settings, with more currencies to pick from. Reminders, challenges and nudges follow each new client's own time zone. Clients who joined before this update keep Philippine time.",
+      "coach": "Client sign-up now picks up the client's country: phone numbers in international format, the right address fields, and lb and ft/in for US clients (still saved in kg and cm). Book me shows your packages in the currency you choose in Settings, with more currencies to pick from. Reminders, challenges and nudges follow each new client's own time zone. Clients who joined before this update keep their original time zone.",
       "client": "Sign-up now asks for your country, so your phone number, address and units fit where you live. Dates in the app follow your own time zone."
     }
   },
@@ -390,8 +403,8 @@
     ],
     "title": "Coach Brand Kit (Pro)",
     "body": {
-      "coach": "Pro and Studio (and complimentary full-access accounts) can now list packages and prices on the public profile, let a prospect Book me and join as a client (they pay you by GCash, Maya or bank transfer in the app), collect star reviews from real clients, send branded PB and weekly recap share cards, and set a custom welcome with onboarding questions. Growth coaches see a locked preview and can unlock with Pro. Starter and Growth share cards still use WeightClass branding.",
-      "client": "If your coach is on Pro or Studio, you can leave a star review on their public profile (no name is shown) and share a PB or weekly recap card with their logo. New clients may see a custom welcome and a few extra sign-up questions. Book me on a public profile brings you into the app as their client, where Pay your coach still uses GCash, Maya or bank transfer — no money moves through Autoprod."
+      "coach": "Pro and Studio (and complimentary full-access accounts) can now list packages and prices on the public profile, let a prospect Book me and join as a client (they pay you by bank transfer or e-wallet in the app), collect star reviews from real clients, send branded PB and weekly recap share cards, and set a custom welcome with onboarding questions. Growth coaches see a locked preview and can unlock with Pro. Starter and Growth share cards still use WeightClass branding.",
+      "client": "If your coach is on Pro or Studio, you can leave a star review on their public profile (no name is shown) and share a PB or weekly recap card with their logo. New clients may see a custom welcome and a few extra sign-up questions. Book me on a public profile brings you into the app as their client, where Pay your coach still uses your coach's payment details — no money moves through Autoprod."
     }
   },
   {
@@ -416,8 +429,8 @@
     ],
     "title": "Pay by bank transfer",
     "body": {
-      "coach": "You can now add bank details next to GCash and Maya in Settings. Clients see them on Pay your coach, upload a receipt, and you mark it paid as usual. No money moves through Autoprod.",
-      "client": "If your coach has added bank details, they appear on Pay your coach next to GCash and Maya. Upload a receipt after you transfer. No money moves through Autoprod."
+      "coach": "You can now add bank details in Settings. Clients see them on Pay your coach, upload a receipt, and you mark it paid as usual. No money moves through Autoprod.",
+      "client": "If your coach has added bank details, they appear on Pay your coach. Upload a receipt after you transfer. No money moves through Autoprod."
     }
   },
   {
@@ -429,8 +442,8 @@
     ],
     "title": "Pay your coach",
     "body": {
-      "coach": "Clients can now pay you by GCash or Maya in the app, then upload a receipt for you to mark paid or not received. Set your details and a default fee in Settings. Receipt photos stay private. No money moves through Autoprod.",
-      "client": "Pay your coach has a clearer home in the app. Pay by GCash or Maya using your coach's details, upload a receipt, and you'll see when it's marked paid. No money moves through Autoprod."
+      "coach": "Clients can now pay you in the app, then upload a receipt for you to mark paid or not received. Set your details and a default fee in Settings. Receipt photos stay private. No money moves through Autoprod.",
+      "client": "Pay your coach has a clearer home in the app. Pay using your coach's details, upload a receipt, and you'll see when it's marked paid. No money moves through Autoprod."
     }
   },
   {
