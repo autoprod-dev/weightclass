@@ -1,5 +1,18 @@
 [
   {
+    "id": "copy-12331",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Clearer wording on payments and currency",
+    "body": {
+      "coach": "We've updated a few lines on the public website so they speak to trainers and coaches everywhere: prices show in your local currency, and clients can pay with local methods such as bank transfer and e-wallets. Nothing changes in how payments or billing work.",
+      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "meta-12330",
     "date": "2026-12-02",
     "roles": [
