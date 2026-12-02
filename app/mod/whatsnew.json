@@ -1,5 +1,18 @@
 [
   {
+    "id": "meta-12330",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Updated site description",
+    "body": {
+      "coach": "We've updated the public website description so it speaks to trainers and coaches everywhere. Nothing changes in how you use the app.",
+      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "enforce-12329",
     "date": "2026-12-02",
     "roles": [
