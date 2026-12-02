@@ -1,5 +1,18 @@
 [
   {
+    "id": "legal-12332",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Updated terms and privacy wording",
+    "body": {
+      "coach": "We've updated a couple of lines in the Terms and Privacy pages so they speak to trainers and coaches everywhere. Nothing changes in how the app, payments or billing work.",
+      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "copy-12331",
     "date": "2026-12-02",
     "roles": [
