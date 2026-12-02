@@ -1,5 +1,18 @@
 [
   {
+    "id": "login-smooth-12336",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Smoother log in",
+    "body": {
+      "coach": "Logging in, signing up and resetting your password no longer wait on the background spam check. If a check is ever needed you'll see a short message and a box to tick. Nothing you've saved changes.",
+      "client": "Logging in and resetting your password are smoother. If a quick spam check is ever needed you'll see a short message. Nothing you've saved changes."
+    }
+  },
+  {
     "id": "signup-protect-12335",
     "date": "2026-12-02",
     "roles": [
