@@ -1,5 +1,16 @@
 [
   {
+    "id": "admin-social-12338",
+    "date": "2026-12-02",
+    "roles": [
+      "admin"
+    ],
+    "title": "Autoprod Admin: Social panel for every platform",
+    "body": {
+      "admin": "Autoprod Admin now shows followers, views, engagement and trial sign-ups (leads) for X, Instagram, Facebook, YouTube and Reddit, with a 7-day trend. Explanations and long breakdowns fold away so the numbers stay on screen. Internal only: never shown to coaches or clients."
+    }
+  },
+  {
     "id": "login-smooth-12336",
     "date": "2026-12-02",
     "roles": [
