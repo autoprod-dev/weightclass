@@ -1,5 +1,18 @@
 [
   {
+    "id": "locale-12333",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Dates and prices fit where you are",
+    "body": {
+      "coach": "Dates now follow your device's language and region, and visitors we can't place see Australian dollars instead of pesos. Visitors in the Philippines still see pesos. Nothing you've already saved changes.",
+      "client": "Dates now follow your device's language and region."
+    }
+  },
+  {
     "id": "legal-12332",
     "date": "2026-12-02",
     "roles": [
