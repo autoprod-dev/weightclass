@@ -1,5 +1,18 @@
 [
   {
+    "id": "global-pricing-12339",
+    "date": "2026-12-03",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Prices shown in your local currency",
+    "body": {
+      "coach": "Plan prices on the website and in the app are now shown in your local currency. Checkout still confirms the exact amount before you pay. Terms and privacy wording match. Nothing you've already saved changes.",
+      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+    }
+  },
+  {
     "id": "admin-social-12338",
     "date": "2026-12-02",
     "roles": [
