@@ -1,5 +1,18 @@
 [
   {
+    "id": "signup-protect-12335",
+    "date": "2026-12-02",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "Extra protection against spam sign-ups",
+    "body": {
+      "coach": "Sign-up, log in and password reset now include an extra security check to block spam accounts. It runs quietly in the background and does not change how you use the app.",
+      "client": "Log in and password reset now include an extra security check to block spam. It runs quietly in the background and does not change how you use the app."
+    }
+  },
+  {
     "id": "global-12334",
     "date": "2026-12-02",
     "roles": [
