@@ -1,5 +1,14 @@
 [
   {
+    "id": "help-inbox-12341",
+    "date": "2026-12-03",
+    "roles": [
+      "admin"
+    ],
+    "title": "Help inbox shows the customer's message",
+    "body": "The WeightClass Help inbox now previews the coach or client's own message, not the automatic acknowledgement. A reply you have already sent still appears as the latest text."
+  },
+  {
     "id": "help-signoff-12340",
     "date": "2026-12-03",
     "roles": [
