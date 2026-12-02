@@ -1,5 +1,18 @@
 [
   {
+    "id": "help-signoff-12340",
+    "date": "2026-12-03",
+    "roles": [
+      "coach",
+      "client"
+    ],
+    "title": "WeightClass Help replies now come from Piper",
+    "body": {
+      "coach": "Replies and acknowledgements in WeightClass Help are now signed \"Piper, Autoprod Manager\". Replies you have already received stay as they are. Nothing else changes.",
+      "client": "Replies and acknowledgements in WeightClass Help are now signed \"Piper, Autoprod Manager\". Replies you have already received stay as they are."
+    }
+  },
+  {
     "id": "global-pricing-12339",
     "date": "2026-12-03",
     "roles": [
@@ -697,7 +710,7 @@
     ],
     "title": "Help in Chat",
     "body": {
-      "client": "If something in the app isn’t working, open Chat and go to WeightClass Help. Describe the problem and attach a screenshot if you can. We’ll pick it up and get it fixed quickly. — Percy, WeightClass HQ Manager",
+      "client": "If something in the app isn’t working, open Chat and go to WeightClass Help. Describe the problem and attach a screenshot if you can. We’ll pick it up and get it fixed quickly. — Piper, Autoprod Manager",
       "coach": "Clients can report an app problem in WeightClass Help, pinned at the top of their Chat. Those reports go to Autoprod, not to your client Chat. Training messages are unchanged."
     }
   }
