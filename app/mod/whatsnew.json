@@ -1,5 +1,14 @@
 [
   {
+    "id": "visitors-human-12343",
+    "date": "2026-12-03",
+    "roles": [
+      "admin"
+    ],
+    "title": "Visitors panel tells people, bots and uncertain visits apart",
+    "body": "Each visit is now judged on real evidence: the browser name, the automation flag, known crawler, link-preview and data-centre networks, and machine-like timing. A visit whose page ran in a visible browser and stayed a few seconds counts as a person even without a tap, shown as \"bounced\". Only visits with bot evidence go to \"bots ignored\". Visits without enough evidence either way are shown as a small \"uncertain\" count and are not in visits."
+  },
+  {
     "id": "visitors-bots-12342",
     "date": "2026-12-03",
     "roles": [
