@@ -1,5 +1,14 @@
 [
   {
+    "id": "visitors-bots-12342",
+    "date": "2026-12-03",
+    "roles": [
+      "admin"
+    ],
+    "title": "Visitors panel counts bots in one place only",
+    "body": "Bots, link checkers, automated browsers, visits where nobody ever tapped, clicked, typed or scrolled, and our own test traffic are now counted only in \"bots ignored\". Visits, visitors, landing and sign-up page, intent, signed up, time on site, every breakdown and Latest visits count real people only, including past visits. \"No interaction\" now means pages real visitors opened without tapping or scrolling, so it is always part of visits."
+  },
+  {
     "id": "help-inbox-12341",
     "date": "2026-12-03",
     "roles": [
