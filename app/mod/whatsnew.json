@@ -1,5 +1,14 @@
 [
   {
+    "id": "fab-clear-12351",
+    "date": "2026-12-04",
+    "roles": [
+      "coach"
+    ],
+    "title": "Nothing hidden behind the + button",
+    "body": "On phones, the cards on the coach home screen now leave room on the right for the floating + button, so it no longer sits on top of any text or button as you scroll. In the \"Get started with your first client\" checklist, each step's title now fits on one line again, with its button underneath on the right."
+  },
+  {
     "id": "clear-locks-12350",
     "date": "2026-12-04",
     "roles": [
