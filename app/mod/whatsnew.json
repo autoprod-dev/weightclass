@@ -1,5 +1,14 @@
 [
   {
+    "id": "signup-rows-12344",
+    "date": "2026-12-04",
+    "roles": [
+      "admin"
+    ],
+    "title": "Sign-up tracker stops counting repeats and test copies",
+    "body": "The older sign-up tracker in the app now records a row only when it has a valid email address, taken from the form or from the signed-in account. It writes nothing from test or development copies (localhost, the GitHub Pages copies, /weightclass-test/ and /physique-fitness-tracker/), from devices with ?notrack=1, or from our own test-account logins. The same browser is recorded once per 30 minutes and the same email once per 24 hours. The invite-link join form now asks for an email address, checks it, shows \"Sending…\" while it sends and says \"You're already signed up\" instead of recording a repeat. Earlier rows are unchanged."
+  },
+  {
     "id": "visitors-human-12343",
     "date": "2026-12-03",
     "roles": [
