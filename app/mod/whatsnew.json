@@ -1,5 +1,15 @@
 [
   {
+    "id": "clear-locks-12350",
+    "date": "2026-12-04",
+    "roles": [
+      "coach",
+      "solo"
+    ],
+    "title": "Clearer messages when access is paused",
+    "body": "If a paid plan's renewal did not go through, the note now says \"Your plan has paused. Pick a plan to pick up where you left off.\" instead of \"Your trial has finished\". The Solo locked pop-up now shows its title once. On phones, the floating + button no longer covers the \"Set up\" button in the coach checklist. The business pilot finished note now uses the same calm style as the grace note."
+  },
+  {
     "id": "leftovers-12349",
     "date": "2026-12-04",
     "roles": [
