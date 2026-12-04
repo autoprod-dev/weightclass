@@ -1,5 +1,14 @@
 [
   {
+    "id": "trial-nocard-12345",
+    "date": "2026-12-04",
+    "roles": [
+      "coach"
+    ],
+    "title": "7-day free trial, no card needed",
+    "body": "The coach trial is 7 days, and no card is needed to start or to use the app during those 7 days. After you sign up, Open the app is the next step. Payment is asked only when the trial ends, after a short grace period, from the existing pay screen. The reminder a few days before the end still arrives, and it no longer asks you to add a card early."
+  },
+  {
     "id": "signup-rows-12344",
     "date": "2026-12-04",
     "roles": [
