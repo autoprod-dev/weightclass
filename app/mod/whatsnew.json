@@ -1,5 +1,15 @@
 [
   {
+    "id": "softer-grace-12348",
+    "date": "2026-12-04",
+    "roles": [
+      "coach",
+      "solo"
+    ],
+    "title": "A friendlier note when your free trial ends",
+    "body": "When your free trial ends, the note at the top of the app and on the Account page now says \"Enjoying WeightClass HQ? 💪 Pick a plan to keep going. Your clients and progress stay just as they are.\" with a \"Choose my plan\" button and, in smaller text, how long your access stays open, in your own time zone. The payment-methods question on the website FAQ and the Brand Kit upgrade buttons in Settings are hidden during the free trial and shown again after it ends."
+  },
+  {
     "id": "trial-tier-tz-12347",
     "date": "2026-12-04",
     "roles": [
