@@ -1,5 +1,14 @@
 [
   {
+    "id": "trial-tier-tz-12347",
+    "date": "2026-12-04",
+    "roles": [
+      "coach"
+    ],
+    "title": "Your chosen plan and your own time zone",
+    "body": "The plan you pick on the pricing page now carries through to your account, even if you open the confirmation link or log in on another device. Your account also stores your own time zone from your device when you sign up, and on your next login if it was empty. WeightClass Help no longer suggests adding a card before the trial ends, and during an active trial the Account page no longer shows a card row. Payment is still asked only when the trial ends."
+  },
+  {
     "id": "admin-dated-12346",
     "date": "2026-12-04",
     "roles": [
