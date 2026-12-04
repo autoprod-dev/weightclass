@@ -1,5 +1,14 @@
 [
   {
+    "id": "admin-dated-12346",
+    "date": "2026-12-04",
+    "roles": [
+      "admin"
+    ],
+    "title": "Admin page: every section by day, month or year, with social post markers",
+    "body": "Visitors, Social and a new Sign-ups / leads section on the Autoprod Admin page now have Day, Month and Year views with a date picker and previous / next buttons. Each view shows a dated table (and a small chart for visits and sign-ups) for Sydney days, months or years. Social posts recorded by the collector are marked on their day with the platform, the Sydney time and a link, next to the website visits and sign-ups on that day and the next two days, plus an uplift against the average of the days before. Where the collector has no snapshot or no date for a platform, the page says so instead of filling anything in. Bots stay only in \"bots ignored\"."
+  },
+  {
     "id": "trial-nocard-12345",
     "date": "2026-12-04",
     "roles": [
