@@ -1,5 +1,15 @@
 [
   {
+    "id": "leftovers-12349",
+    "date": "2026-12-04",
+    "roles": [
+      "coach",
+      "solo"
+    ],
+    "title": "Clearer notes after the free trial",
+    "body": "After the 2-day grace period, the app and the Account page now show a calm note: \"Your trial has finished. Pick a plan to pick up where you left off. Your clients and progress are saved.\" with a \"Choose my plan\" button. The Account page now shows billing details only once a plan is paid. On the business pilot page, the Billing row now says \"Choose how to pay when your pilot ends. Or ask us for an invoice.\" On phones, the floating + button no longer sits on top of the note at the top of the coach app."
+  },
+  {
     "id": "softer-grace-12348",
     "date": "2026-12-04",
     "roles": [
@@ -220,9 +230,9 @@
       "coach",
       "client"
     ],
-    "title": "Business accounts can add a card",
+    "title": "Business accounts after the pilot",
     "body": {
-      "coach": "Business and gym accounts can now add a card from the Account page so their plan carries on after the free 30-day pilot. Nothing is charged during the pilot. Other plans are unchanged.",
+      "coach": "Business and gym accounts can now choose how to pay from the Account page so their plan carries on after the free 30-day pilot. Nothing is charged during the pilot. Other plans are unchanged.",
       "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
     }
   },
