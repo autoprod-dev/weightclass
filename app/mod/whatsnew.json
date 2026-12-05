@@ -1,5 +1,15 @@
 [
   {
+    "id": "journey-12352",
+    "date": "2026-12-06",
+    "roles": [
+      "coach",
+      "solo"
+    ],
+    "title": "Dates in your own time zone",
+    "body": "Trial, grace and plan dates now show in the time zone where you live. Your 7-day free trial stays card-free: you only pick a plan and pay after it ends, if you want to keep going. Sign-in and sign-up screens are a little tidier too."
+  },
+  {
     "id": "fab-clear-12351",
     "date": "2026-12-04",
     "roles": [
