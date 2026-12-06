@@ -1,5 +1,14 @@
 [
   {
+    "id": "quiet-12353",
+    "date": "2026-12-06",
+    "roles": [
+      "coach"
+    ],
+    "title": "Spot clients who go quiet",
+    "body": "A new Needs attention card at the top of your dashboard lists any client who has not logged for 3 days or more, with how long they have been quiet and what they last logged. Tap Message to open their chat with a friendly note ready to send. You also get a notice the first time a client goes quiet. Your clients now get a short, friendly check-in on the evening of their second quiet day, and a welcome back when they start logging again."
+  },
+  {
     "id": "journey-12352",
     "date": "2026-12-06",
     "roles": [
