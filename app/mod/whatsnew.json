@@ -1,5 +1,25 @@
 [
   {
+    "id": "ranks-12357",
+    "date": "2026-12-08",
+    "roles": [
+      "client",
+      "solo",
+      "coach"
+    ],
+    "title": "Leaderboards in the Feed: Ranks and Live",
+    "body": "Open Feed, then Ranks, to see 8 boards (most active, weekly streak, total workouts, PBs, volume, habits, consistency and strength vs bodyweight) worldwide, in your country and among your connections. Live shows progress from people who chose to share it. You\u2019re not on any board until you turn it on, Strength is a separate choice, and you can turn either off any time. Your rank counts only people who joined that board."
+  },
+  {
+    "id": "mytraining-12357",
+    "date": "2026-12-08",
+    "roles": [
+      "coach"
+    ],
+    "title": "My training: your own workouts, food, Feed and Ranks",
+    "body": "The My food card on Home is now My training. Log your own workouts and meals, and open your own Feed and leaderboards, all kept separate from your clients. Tap \u2190 Coach app to come back."
+  },
+  {
     "id": "help-start-12354",
     "date": "2026-12-06",
     "roles": [
