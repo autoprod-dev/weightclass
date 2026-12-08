@@ -1,5 +1,17 @@
 [
   {
+    "id": "starter-routine-12367",
+    "date": "2026-12-08",
+    "roles": [
+      "solo"
+    ],
+    "plans": [
+      "solo"
+    ],
+    "title": "One-tap starter routine",
+    "body": "New to training or short on time? On Today, tap \"Use a starter routine\" for three simple full-body days a week (Mon, Wed, Fri), ready to train straight away. You can change any exercise later in My routine."
+  },
+  {
     "id": "push-followups-12363",
     "date": "2026-12-08",
     "roles": [
