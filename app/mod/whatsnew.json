@@ -1,5 +1,17 @@
 [
   {
+    "id": "solo-help-12358",
+    "date": "2026-12-08",
+    "roles": [
+      "solo"
+    ],
+    "plans": [
+      "solo"
+    ],
+    "title": "Help is now a tab in your app",
+    "body": "Training solo? Tap Help at the bottom of the screen to message WeightClass Help about anything in the app that isn\u2019t working, with a screenshot if you like. It\u2019s just you and WeightClass Help, with no coach chat."
+  },
+  {
     "id": "ranks-12357",
     "date": "2026-12-08",
     "roles": [
@@ -8,7 +20,8 @@
       "coach"
     ],
     "title": "Leaderboards in the Feed: Ranks and Live",
-    "body": "Open Feed, then Ranks, to see 8 boards (most active, weekly streak, total workouts, PBs, volume, habits, consistency and strength vs bodyweight) worldwide, in your country and among your connections. Live shows progress from people who chose to share it. You\u2019re not on any board until you turn it on, Strength is a separate choice, and you can turn either off any time. Your rank counts only people who joined that board."
+    "body": "Open Feed, then Ranks, to see 8 boards (most active, weekly streak, total workouts, PBs, volume, habits, consistency and strength vs bodyweight) worldwide, in your country and among your connections. Live shows progress from people who chose to share it. You\u2019re not on any board until you turn it on, Strength is a separate choice, and you can turn either off any time. Your rank counts only people who joined that board.",
+    "needs": "lb"
   },
   {
     "id": "mytraining-12357",
@@ -16,8 +29,8 @@
     "roles": [
       "coach"
     ],
-    "title": "My training: your own workouts, food, Feed and Ranks",
-    "body": "The My food card on Home is now My training. Log your own workouts and meals, and open your own Feed and leaderboards, all kept separate from your clients. Tap \u2190 Coach app to come back."
+    "title": "My training: your own workouts, food and Feed",
+    "body": "The My food card on Home is now My training. Log your own workouts and meals and use your own Feed, all kept separate from your clients. Tap \u2190 Coach app to come back."
   },
   {
     "id": "help-start-12354",
