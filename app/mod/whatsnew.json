@@ -1,5 +1,17 @@
 [
   {
+    "id": "solo-wording-12359",
+    "date": "2026-12-08",
+    "roles": [
+      "solo"
+    ],
+    "plans": [
+      "solo"
+    ],
+    "title": "Solo screens now talk to you, not a coach",
+    "body": "Training solo? Your Today, Food, Routine and Progress screens no longer mention a coach. Photos are private to you, and replies from WeightClass Help now show on Today."
+  },
+  {
     "id": "solo-help-12358",
     "date": "2026-12-08",
     "roles": [
