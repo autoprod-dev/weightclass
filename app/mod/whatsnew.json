@@ -1,5 +1,16 @@
 [
   {
+    "id": "update-notify-12361",
+    "date": "2026-12-08",
+    "roles": [
+      "coach",
+      "client",
+      "solo"
+    ],
+    "title": "You'll now know when WeightClass HQ updates",
+    "body": "After an update, a small bar says WeightClass HQ has been updated and takes you straight to What's New. A red dot sits on What's New until you've read it, and it clears on all your devices. If you've turned on phone notifications, you also get a short ping for big updates only."
+  },
+  {
     "id": "solo-wording-12359",
     "date": "2026-12-08",
     "roles": [
