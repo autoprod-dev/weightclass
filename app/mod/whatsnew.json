@@ -1,5 +1,16 @@
 [
   {
+    "id": "push-followups-12363",
+    "date": "2026-12-08",
+    "roles": [
+      "coach",
+      "client",
+      "solo"
+    ],
+    "title": "Choose your big update pings",
+    "body": "Under Phone notifications there is now a separate \"Big update pings\" switch, so you can keep chat notifications on and turn the pings for big WeightClass HQ updates off, or the other way round. Coaches with no clients yet can now turn on phone notifications too."
+  },
+  {
     "id": "update-notify-12361",
     "date": "2026-12-08",
     "roles": [
