@@ -1,5 +1,16 @@
 [
   {
+    "id": "photo-storage-12369",
+    "date": "2026-12-11",
+    "roles": [
+      "coach",
+      "client",
+      "solo"
+    ],
+    "title": "Progress photos stored safely in your account",
+    "body": "Progress photos are now kept in secure cloud storage, and your phone keeps small previews, so the app stays quick and every save goes through. Tap a photo to see it full size."
+  },
+  {
     "id": "starter-routine-12367",
     "date": "2026-12-08",
     "roles": [
