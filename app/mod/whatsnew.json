@@ -1,5 +1,15 @@
 [
   {
+    "id": "solo-exercises-12372",
+    "date": "2026-12-11",
+    "roles": [
+      "coach",
+      "solo"
+    ],
+    "title": "188 built-in exercises, now with search",
+    "body": "The exercise library has grown from 48 to 188 common gym exercises, each with its muscle group and equipment. In My routine, type a word like row, curl or squat to find one and add it in a tap. Your own exercises, logs and PBs stay exactly as they were."
+  },
+  {
     "id": "landing-clips-12371",
     "date": "2026-12-11",
     "roles": [
