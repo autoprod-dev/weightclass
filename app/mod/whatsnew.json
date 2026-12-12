@@ -1,5 +1,15 @@
 [
   {
+    "id": "settings-12375",
+    "date": "2026-12-13",
+    "roles": [
+      "solo",
+      "client"
+    ],
+    "title": "Settings, and a smoother screen",
+    "body": "There is now a Settings gear at the top of the app. Tap it for your account and plan, reminders, light or dark, your routine and goals, feedback, help and log out. The screen also stays still when it refreshes, with no flashing and no jumping back to the top."
+  },
+  {
     "id": "solo-challenges-12374",
     "date": "2026-12-13",
     "roles": [
