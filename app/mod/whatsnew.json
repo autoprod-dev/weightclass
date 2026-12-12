@@ -1,5 +1,12 @@
 [
   {
+    "id": "food-library-guides-12373",
+    "date": "2026-12-12",
+    "roles": ["coach", "client", "solo"],
+    "title": "Food, workouts and how-to guides",
+    "body": "Food logging has a much larger list, including Australian staples and common packaged foods, plus grams or millilitres and fibre next to calories, protein, carbs and fat. Your own foods and recipes are still there, and you can still edit a logged item. Training has a workout library: filter by goal, level, equipment and muscle group. Coaches can assign one to a client. If you train solo, you can start or save one. Every exercise has a how-to with the muscles it works highlighted. The website questions now say who each plan is for: Solo lifters pay for Solo, coaches pay for a coach plan, and clients of a coach do not pay WeightClass."
+  },
+  {
     "id": "solo-exercises-12372",
     "date": "2026-12-11",
     "roles": [
