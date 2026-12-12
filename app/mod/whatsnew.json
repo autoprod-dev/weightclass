@@ -1,8 +1,30 @@
 [
   {
+    "id": "solo-challenges-12374",
+    "date": "2026-12-13",
+    "roles": [
+      "solo"
+    ],
+    "title": "Challenges, goals and new badges",
+    "body": "Your Today screen now has Challenges: monthly squat, bench and deadlift volume, workouts this month, and a weekly streak. Anyone can join, no coach needed. Scores come from the workouts you log, and boards show only your board name and score. Leave any time. Set your own goals too, like a target lift or workouts each week, and watch the bar fill as you train. There are more badges to earn as well: 250 workouts, 8, 26 and 52-week streaks, and 5, 25 and 50 PBs."
+  },
+  {
+    "id": "client-challenges-12374",
+    "date": "2026-12-13",
+    "roles": [
+      "client"
+    ],
+    "title": "Official challenges in the Feed",
+    "body": "Feed > Challenges now has official monthly and weekly challenges: squat, bench and deadlift volume, workouts this month, and a weekly streak. Join if you like. Scores come from the workouts you log, and boards show only your Feed name and score. There are also more badges to earn: 250 workouts, longer streaks and more PBs."
+  },
+  {
     "id": "food-library-guides-12373",
     "date": "2026-12-12",
-    "roles": ["coach", "client", "solo"],
+    "roles": [
+      "coach",
+      "client",
+      "solo"
+    ],
     "title": "Food, workouts and how-to guides",
     "body": "Food logging has a much larger list, including Australian staples and common packaged foods, plus grams or millilitres and fibre next to calories, protein, carbs and fat. Your own foods and recipes are still there, and you can still edit a logged item. Training has a workout library: filter by goal, level, equipment and muscle group. Coaches can assign one to a client. If you train solo, you can start or save one. Every exercise has a how-to with the muscles it works highlighted. The website questions now say who each plan is for: Solo lifters pay for Solo, coaches pay for a coach plan, and clients of a coach do not pay WeightClass."
   },
