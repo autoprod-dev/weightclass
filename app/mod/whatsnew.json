@@ -1,5 +1,15 @@
 [
   {
+    "id": "billing-message-12394",
+    "date": "2026-12-15",
+    "roles": [
+      "coach",
+      "solo"
+    ],
+    "title": "Clearer billing messages",
+    "body": "If you tap Manage billing before you have a subscription, you now see a plain message that you are on a free trial and can choose a plan when you are ready. Other billing errors now say what to do next."
+  },
+  {
     "id": "client-finish-later-12393",
     "date": "2026-12-14",
     "roles": [
