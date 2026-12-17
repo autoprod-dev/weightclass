@@ -1,1072 +1,1241 @@
 [
-  {
-    "id": "billing-message-12394",
-    "date": "2026-12-15",
-    "roles": [
-      "coach",
-      "solo"
-    ],
-    "title": "Clearer billing messages",
-    "body": "If you tap Manage billing before you have a subscription, you now see a plain message that you are on a free trial and can choose a plan when you are ready. Other billing errors now say what to do next."
-  },
-  {
-    "id": "client-finish-later-12393",
-    "date": "2026-12-14",
-    "roles": [
-      "client"
-    ],
-    "title": "Finish your sign-up later",
-    "body": "New clients can tap Finish later on the sign-up questions and start using the app straight away. A reminder on Today lets you finish the sign-up any time."
-  },
-  {
-    "id": "hybrid-landing-12393",
-    "date": "2026-12-14",
-    "roles": [
-      "solo",
-      "client",
-      "coach"
-    ],
-    "title": "Hybrid Race",
-    "body": "Hybrid Race is here: training plans for Beginner (8 weeks), Intermediate (10 weeks) and Advanced (12 weeks), race simulations, station PBs and an optional leaderboard."
-  },
-  {
-    "id": "coach-client-sync-12393",
-    "date": "2026-12-14",
-    "roles": [
-      "coach"
-    ],
-    "title": "Clients sync across devices",
-    "body": "Clients you add now appear on all your devices straight away. Clients deleted on one device are removed from your other devices too."
-  },
-  {"id": "seg-board-close-12392", "date": "2026-12-14", "roles": ["solo", "client", "coach"], "title": "Tidier segment leaderboard", "body": "Tidied the segment leaderboard window so it has a single Close button."},
-  {"id": "runplus-hybrid-12391", "date": "2026-12-14", "roles": ["solo", "client", "coach"], "title": "Hybrid Race, plus routes, segments, heatmaps and live location", "body": "Two big additions. Hybrid Race (in Progress) lets you simulate the run-and-station fitness race format: 8 × 1 km runs, each followed by a station (ski erg, sled push, sled pull, burpee broad jumps, row, farmers carry, sandbag lunges, wall balls), as a full, half, quarter or custom race. A big timer guides you through every run, station and transition, with splits, a goal pace and how far ahead or behind you are. Run outside with GPS or on a treadmill, and pick your division (Open, Pro, Doubles or Relay; women, men or mixed) to see the weights in kg and lb. You also get station PBs, run pace under fatigue (first run vs last), a predicted finish and your history. Three training plans (beginner 8 weeks, intermediate 10, advanced 12) are in the Workout library, so coaches can assign them and see their clients' splits and plan adherence in the Cardio tab. Leaderboards are optional and off until you turn them on. Four new exercises (burpee broad jump, sandbag lunge, run, treadmill run) come with How to guides and the camera form check. Running also got an upgrade. Tap Routes on the Runs tab to get a loop or out-and-back of the distance you choose, starting where you are, anywhere in the world, then follow it on the map with an alert if you go off route. Make segments from any run and every run that covers one gets a time, PRs and a leaderboard (Everyone or just your coach's team; you choose whether to appear, and your privacy zone is never shared). See all your routes on a personal heatmap. Turn on Share my live location before a run to send a link that shows where you are until you finish, and your coach can watch too. The screen now stays on while you record where your phone allows it, and if GPS pauses (for example because the screen locked) the run says so honestly instead of guessing. You can also install WeightClass on your home screen in a few taps for a full-screen app."},
-  {"id": "form-every-12390", "date": "2026-12-14", "roles": ["solo", "client", "coach"], "title": "Check my form on every exercise", "body": "The camera form check (beta) now works on every exercise in the library, not just six lifts. Tap Check my form on any exercise, in the workout player or on its How to sheet, and it opens set up for that exercise, with the best camera angle to use. It counts your reps (or times your hold on planks, wall sits and carries), gives live tips for that movement, like keeping your elbows pinned on curls or your hips level in a plank, and scores the set out of 100. One-arm and one-leg moves follow the side that's working. On machines, lying or seated moves, fast lifts and cardio a phone camera can't see everything, so the setup screen says so and it only scores what it can check: range, tempo and rhythm. Coaches get it in My training too. As before, no video is saved or uploaded: only the score and the tip are saved with your set. Also fixed: links that open a set screen, such as Progress, now go there even after a reload."},
-  {"id": "back-library-12389", "date": "2026-12-14", "roles": ["solo", "client", "coach"], "title": "Back button fixed, new Library tab", "body": "Your phone's back gesture and back button now stay inside the app: back goes to the screen you were on before, or closes the open pop-up, and never drops you on the log-in page while you're signed in. Reloading keeps you on the same screen. There's a new Library tab with every exercise (search it, or filter by muscle group and equipment) and the ready-made workouts. Every exercise has a How to button, in the Library, on your routine and during a workout. Routine is tidier: a week strip, today's workout up top and other days folded away. Squats, deadlifts, lunges, push-ups, overhead presses and rows now show a Check my form button at the top of the exercise in the workout player and on the How to sheet; it opens the camera form check already set to that lift. Coaches get Library in the main menu, a back arrow on client pages, and the same buttons in My training."},
-  {"id": "tidy-tabs-12386", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Tidier tabs", "body": "Progress now opens on a short overview (this week, latest PB, weight, runs, form score, badges) with tabs for Strength, Body, Runs, Form and Awards, and it remembers the tab you used last. Today shows the key cards first and tucks the extras under More on Today. Coaches get grouped client tabs with sub-tabs, a Quick actions fold, folded long cards, and a tidier Dashboard and Settings. The Settings gear is now always visible, on every screen. Nothing was removed."},
-  {"id": "solo-nudges-12385", "date": "2026-12-13", "roles": ["solo"], "title": "Motivation nudges", "body": "Training solo? WeightClass HQ now cheers you on: a friendly nudge if you miss your usual training days, a high-five for wins like a new PB, weeks in a row or a running milestone (with a card you can share), and a short Sunday recap with next week's goal. At most 3 a week, timed to when you usually train and never in your quiet hours. Change or switch them off in Settings › Motivation nudges."},
-  {"id": "form-check-12384", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Camera form check (beta)", "body": "Prop your phone up and do your set: the camera counts your reps and gives live tips for squat, deadlift, lunge, push-up, overhead press and row, on screen and out loud. Each set gets a form score out of 100 with its top tip. It all runs on your phone, so no video is saved or uploaded. Start it from the workout player or Progress. Coaches see their clients' form scores. A guide only, not medical advice."},
-  {"id": "run-wear-12383", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Watch files and heart-rate straps", "body": "Import runs and rides straight from your watch as FIT files (as well as GPX and TCX), with heart rate, cadence and heart-rate zones. On Android or a computer, pair a Bluetooth heart-rate strap to see live heart rate and zones while you run or work out."},
-  {"id": "run-track-12382", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Record your runs with GPS", "body": "Record runs, walks and rides with live pace, km splits, auto-pause and spoken km updates. See your route on a map, splits, climb and best efforts, chase running PBs and a weekly distance goal, and import GPX or TCX files from your watch. Your start and finish are always hidden from others. Coaches see their clients' runs and can give kudos."},
-  {"id": "body-comp-12381", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Body composition tracking", "body": "Log weight, body fat %, muscle mass and more from a smart scale, InBody or DEXA scan, or a tape-measure estimate. See weight, body fat and fat vs lean mass trends on Progress. Coaches see each client's trends on their profile."},
-  {"id": "face-clear-12380", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Moving guides: face always clear", "body": "Front squat and the other front-rack lifts now show a proper rack (elbows forward and level, bar on the shoulders). Across all 188 guides, an arm, plate, dumbbell or kettlebell no longer hides the lifter's face."},
-  {"id": "front-rack-12379", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Front squat guide clearer", "body": "In the moving guides, the plate on front squats, thrusters, cleans and overhead presses no longer covers the lifter's face, so the head and the bar position are easy to see."},
-  {"id": "bar-placement-12378", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Back squat bar position fixed", "body": "In the moving guides, the bar for back squats and other back-loaded lifts now sits on the upper back behind the neck, with the plate behind the lifter. The stationary bike guide now shows a handlebar."},
-  {"id": "moving-guides-12377", "date": "2026-12-13", "roles": ["solo", "client", "coach"], "title": "Every exercise now moves", "body": "Tap How to on any exercise to see a person doing the full movement on a loop, with the right gear: bench, cable machine, dumbbells, kettlebell, bar or mat. The working muscles light up as the rep plays and holds like the plank breathe on a steady glow. Your own custom exercises get the closest matching movement. Tap the figure to pause."},
-  {
-    "id": "moving-guides-12376",
-    "date": "2026-12-13",
-    "roles": [
-      "solo",
-      "client",
-      "coach"
-    ],
-    "title": "Moving exercise guides",
-    "body": "Tap How to on Back squat, Bench press, Deadlift or Barbell row to see a lifter doing a full rep on a loop. The muscles doing the work light up on the figure and on the body map as the rep plays, and the matching step is highlighted. Tap the figure to pause. More exercises are coming."
-  },
-  {
-    "id": "settings-12375",
-    "date": "2026-12-13",
-    "roles": [
-      "solo",
-      "client"
-    ],
-    "title": "Settings, and a smoother screen",
-    "body": "There is now a Settings gear at the top of the app. Tap it for your account and plan, reminders, light or dark, your routine and goals, feedback, help and log out. The screen also stays still when it refreshes, with no flashing and no jumping back to the top."
-  },
-  {
-    "id": "solo-challenges-12374",
-    "date": "2026-12-13",
-    "roles": [
-      "solo"
-    ],
-    "title": "Challenges, goals and new badges",
-    "body": "Your Today screen now has Challenges: monthly squat, bench and deadlift volume, workouts this month, and a weekly streak. Anyone can join, no coach needed. Scores come from the workouts you log, and boards show only your board name and score. Leave any time. Set your own goals too, like a target lift or workouts each week, and watch the bar fill as you train. There are more badges to earn as well: 250 workouts, 8, 26 and 52-week streaks, and 5, 25 and 50 PBs."
-  },
-  {
-    "id": "client-challenges-12374",
-    "date": "2026-12-13",
-    "roles": [
-      "client"
-    ],
-    "title": "Official challenges in the Feed",
-    "body": "Feed > Challenges now has official monthly and weekly challenges: squat, bench and deadlift volume, workouts this month, and a weekly streak. Join if you like. Scores come from the workouts you log, and boards show only your Feed name and score. There are also more badges to earn: 250 workouts, longer streaks and more PBs."
-  },
-  {
-    "id": "food-library-guides-12373",
-    "date": "2026-12-12",
-    "roles": [
-      "coach",
-      "client",
-      "solo"
-    ],
-    "title": "Food, workouts and how-to guides",
-    "body": "Food logging has a much larger list, including Australian staples and common packaged foods, plus grams or millilitres and fibre next to calories, protein, carbs and fat. Your own foods and recipes are still there, and you can still edit a logged item. Training has a workout library: filter by goal, level, equipment and muscle group. Coaches can assign one to a client. If you train solo, you can start or save one. Every exercise has a how-to with the muscles it works highlighted. The website questions now say who each plan is for: Solo lifters pay for Solo, coaches pay for a coach plan, and clients of a coach do not pay WeightClass."
-  },
-  {
-    "id": "solo-exercises-12372",
-    "date": "2026-12-11",
-    "roles": [
-      "coach",
-      "solo"
-    ],
-    "title": "188 built-in exercises, now with search",
-    "body": "The exercise library has grown from 48 to 188 common gym exercises, each with its muscle group and equipment. In My routine, type a word like row, curl or squat to find one and add it in a tap. Your own exercises, logs and PBs stay exactly as they were."
-  },
-  {
-    "id": "landing-clips-12371",
-    "date": "2026-12-11",
-    "roles": [
-      "coach"
-    ],
-    "title": "See WeightClass HQ in action",
-    "body": "The WeightClass HQ website now has three short clips that show how it works, so you can share the page with clients and other coaches. The app itself is unchanged."
-  },
-  {
-    "id": "private-files-12370",
-    "date": "2026-12-11",
-    "roles": [
-      "coach",
-      "client",
-      "solo"
-    ],
-    "title": "Chat photos and receipts are even more private",
-    "body": "Photos, videos, voice notes and payment receipts in chat now open through short-lived private links that only you and your coach can get. Nothing changes in how you use the app."
-  },
-  {
-    "id": "photo-storage-12369",
-    "date": "2026-12-11",
-    "roles": [
-      "coach",
-      "client",
-      "solo"
-    ],
-    "title": "Progress photos stored safely in your account",
-    "body": "Progress photos are now kept in secure cloud storage, and your phone keeps small previews, so the app stays quick and every save goes through. Tap a photo to see it full size."
-  },
-  {
-    "id": "starter-routine-12367",
-    "date": "2026-12-08",
-    "roles": [
-      "solo"
-    ],
-    "plans": [
-      "solo"
-    ],
-    "title": "One-tap starter routine",
-    "body": "New to training or short on time? On Today, tap \"Use a starter routine\" for three simple full-body days a week (Mon, Wed, Fri), ready to train straight away. You can change any exercise later in My routine."
-  },
-  {
-    "id": "push-followups-12363",
-    "date": "2026-12-08",
-    "roles": [
-      "coach",
-      "client",
-      "solo"
-    ],
-    "title": "Choose your big update pings",
-    "body": "Under Phone notifications there is now a separate \"Big update pings\" switch, so you can keep chat notifications on and turn the pings for big WeightClass HQ updates off, or the other way round. Coaches with no clients yet can now turn on phone notifications too."
-  },
-  {
-    "id": "update-notify-12361",
-    "date": "2026-12-08",
-    "roles": [
-      "coach",
-      "client",
-      "solo"
-    ],
-    "title": "You'll now know when WeightClass HQ updates",
-    "body": "After an update, a small bar says WeightClass HQ has been updated and takes you straight to What's New. A red dot sits on What's New until you've read it, and it clears on all your devices. If you've turned on phone notifications, you also get a short ping for big updates only."
-  },
-  {
-    "id": "solo-wording-12359",
-    "date": "2026-12-08",
-    "roles": [
-      "solo"
-    ],
-    "plans": [
-      "solo"
-    ],
-    "title": "Solo screens now talk to you, not a coach",
-    "body": "Training solo? Your Today, Food, Routine and Progress screens no longer mention a coach. Photos are private to you, and replies from WeightClass Help now show on Today."
-  },
-  {
-    "id": "solo-help-12358",
-    "date": "2026-12-08",
-    "roles": [
-      "solo"
-    ],
-    "plans": [
-      "solo"
-    ],
-    "title": "Help is now a tab in your app",
-    "body": "Training solo? Tap Help at the bottom of the screen to message WeightClass Help about anything in the app that isn’t working, with a screenshot if you like. It’s just you and WeightClass Help, with no coach chat."
-  },
-  {
-    "id": "ranks-12357",
-    "date": "2026-12-08",
-    "roles": [
-      "client",
-      "solo",
-      "coach"
-    ],
-    "title": "Leaderboards in the Feed: Ranks and Live",
-    "body": "Open Feed, then Ranks, to see 8 boards (most active, weekly streak, total workouts, PBs, volume, habits, consistency and strength vs bodyweight) worldwide, in your country and among your connections. Live shows progress from people who chose to share it. You’re not on any board until you turn it on, Strength is a separate choice, and you can turn either off any time. Your rank counts only people who joined that board.",
-    "needs": "lb"
-  },
-  {
-    "id": "mytraining-12357",
-    "date": "2026-12-08",
-    "roles": [
-      "coach"
-    ],
-    "title": "My training: your own workouts, food and Feed",
-    "body": "The My food card on Home is now My training. Log your own workouts and meals and use your own Feed, all kept separate from your clients. Tap ← Coach app to come back."
-  },
-  {
-    "id": "help-start-12354",
-    "date": "2026-12-06",
-    "roles": [
-      "coach",
-      "client",
-      "solo"
-    ],
-    "title": "A message from WeightClass Help, in your Help chat",
-    "body": "If WeightClass Help writes to you — an update, a reminder, or a follow-up — it appears in your existing Help chat, even if you have not written in first. The Chat tab and the Help entry show an unread badge until you open it. Your own Help questions stay in that same conversation."
-  },
-  {
-    "id": "quiet-12353",
-    "date": "2026-12-06",
-    "roles": [
-      "coach"
-    ],
-    "title": "Spot clients who go quiet",
-    "body": "A new Needs attention card at the top of your dashboard lists any client who has not logged for 3 days or more, with how long they have been quiet and what they last logged. Tap Message to open their chat with a friendly note ready to send. You also get a notice the first time a client goes quiet. Your clients now get a short, friendly check-in on the evening of their second quiet day, and a welcome back when they start logging again."
-  },
-  {
-    "id": "journey-12352",
-    "date": "2026-12-06",
-    "roles": [
-      "coach",
-      "solo"
-    ],
-    "title": "Dates in your own time zone",
-    "body": "Trial, grace and plan dates now show in the time zone where you live. Your 7-day free trial stays card-free: you only pick a plan and pay after it ends, if you want to keep going. Sign-in and sign-up screens are a little tidier too."
-  },
-  {
-    "id": "fab-clear-12351",
-    "date": "2026-12-04",
-    "roles": [
-      "coach"
-    ],
-    "title": "Nothing hidden behind the + button",
-    "body": "On phones, the cards on the coach home screen now leave room on the right for the floating + button, so it no longer sits on top of any text or button as you scroll. In the \"Get started with your first client\" checklist, each step's title now fits on one line again, with its button underneath on the right."
-  },
-  {
-    "id": "clear-locks-12350",
-    "date": "2026-12-04",
-    "roles": [
-      "coach",
-      "solo"
-    ],
-    "title": "Clearer messages when access is paused",
-    "body": "If a paid plan's renewal did not go through, the note now says \"Your plan has paused. Pick a plan to pick up where you left off.\" instead of \"Your trial has finished\". The Solo locked pop-up now shows its title once. On phones, the floating + button no longer covers the \"Set up\" button in the coach checklist. The business pilot finished note now uses the same calm style as the grace note."
-  },
-  {
-    "id": "leftovers-12349",
-    "date": "2026-12-04",
-    "roles": [
-      "coach",
-      "solo"
-    ],
-    "title": "Clearer notes after the free trial",
-    "body": "After the 2-day grace period, the app and the Account page now show a calm note: \"Your trial has finished. Pick a plan to pick up where you left off. Your clients and progress are saved.\" with a \"Choose my plan\" button. The Account page now shows billing details only once a plan is paid. On the business pilot page, the Billing row now says \"Choose how to pay when your pilot ends. Or ask us for an invoice.\" On phones, the floating + button no longer sits on top of the note at the top of the coach app."
-  },
-  {
-    "id": "softer-grace-12348",
-    "date": "2026-12-04",
-    "roles": [
-      "coach",
-      "solo"
-    ],
-    "title": "A friendlier note when your free trial ends",
-    "body": "When your free trial ends, the note at the top of the app and on the Account page now says \"Enjoying WeightClass HQ? 💪 Pick a plan to keep going. Your clients and progress stay just as they are.\" with a \"Choose my plan\" button and, in smaller text, how long your access stays open, in your own time zone. The payment-methods question on the website FAQ and the Brand Kit upgrade buttons in Settings are hidden during the free trial and shown again after it ends."
-  },
-  {
-    "id": "trial-tier-tz-12347",
-    "date": "2026-12-04",
-    "roles": [
-      "coach"
-    ],
-    "title": "Your chosen plan and your own time zone",
-    "body": "The plan you pick on the pricing page now carries through to your account, even if you open the confirmation link or log in on another device. Your account also stores your own time zone from your device when you sign up, and on your next login if it was empty. WeightClass Help no longer suggests adding a card before the trial ends, and during an active trial the Account page no longer shows a card row. Payment is still asked only when the trial ends."
-  },
-  {
-    "id": "admin-dated-12346",
-    "date": "2026-12-04",
-    "roles": [
-      "admin"
-    ],
-    "title": "Admin page: every section by day, month or year, with social post markers",
-    "body": "Visitors, Social and a new Sign-ups / leads section on the Autoprod Admin page now have Day, Month and Year views with a date picker and previous / next buttons. Each view shows a dated table (and a small chart for visits and sign-ups) for Sydney days, months or years. Social posts recorded by the collector are marked on their day with the platform, the Sydney time and a link, next to the website visits and sign-ups on that day and the next two days, plus an uplift against the average of the days before. Where the collector has no snapshot or no date for a platform, the page says so instead of filling anything in. Bots stay only in \"bots ignored\"."
-  },
-  {
-    "id": "trial-nocard-12345",
-    "date": "2026-12-04",
-    "roles": [
-      "coach"
-    ],
-    "title": "7-day free trial, no card needed",
-    "body": "The coach trial is 7 days, and no card is needed to start or to use the app during those 7 days. After you sign up, Open the app is the next step. Payment is asked only when the trial ends, after a short grace period, from the existing pay screen. The reminder a few days before the end still arrives, and it no longer asks you to add a card early."
-  },
-  {
-    "id": "signup-rows-12344",
-    "date": "2026-12-04",
-    "roles": [
-      "admin"
-    ],
-    "title": "Sign-up tracker stops counting repeats and test copies",
-    "body": "The older sign-up tracker in the app now records a row only when it has a valid email address, taken from the form or from the signed-in account. It writes nothing from test or development copies (localhost, the GitHub Pages copies, /weightclass-test/ and /physique-fitness-tracker/), from devices with ?notrack=1, or from our own test-account logins. The same browser is recorded once per 30 minutes and the same email once per 24 hours. The invite-link join form now asks for an email address, checks it, shows \"Sending…\" while it sends and says \"You're already signed up\" instead of recording a repeat. Earlier rows are unchanged."
-  },
-  {
-    "id": "visitors-human-12343",
-    "date": "2026-12-03",
-    "roles": [
-      "admin"
-    ],
-    "title": "Visitors panel tells people, bots and uncertain visits apart",
-    "body": "Each visit is now judged on real evidence: the browser name, the automation flag, known crawler, link-preview and data-centre networks, and machine-like timing. A visit whose page ran in a visible browser and stayed a few seconds counts as a person even without a tap, shown as \"bounced\". Only visits with bot evidence go to \"bots ignored\". Visits without enough evidence either way are shown as a small \"uncertain\" count and are not in visits."
-  },
-  {
-    "id": "visitors-bots-12342",
-    "date": "2026-12-03",
-    "roles": [
-      "admin"
-    ],
-    "title": "Visitors panel counts bots in one place only",
-    "body": "Bots, link checkers, automated browsers, visits where nobody ever tapped, clicked, typed or scrolled, and our own test traffic are now counted only in \"bots ignored\". Visits, visitors, landing and sign-up page, intent, signed up, time on site, every breakdown and Latest visits count real people only, including past visits. \"No interaction\" now means pages real visitors opened without tapping or scrolling, so it is always part of visits."
-  },
-  {
-    "id": "help-inbox-12341",
-    "date": "2026-12-03",
-    "roles": [
-      "admin"
-    ],
-    "title": "Help inbox shows the customer's message",
-    "body": "The WeightClass Help inbox now previews the coach or client's own message, not the automatic acknowledgement. A reply you have already sent still appears as the latest text."
-  },
-  {
-    "id": "help-signoff-12340",
-    "date": "2026-12-03",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "WeightClass Help replies now come from Piper",
-    "body": {
-      "coach": "Replies and acknowledgements in WeightClass Help are now signed \"Piper, Autoprod Manager\". Replies you have already received stay as they are. Nothing else changes.",
-      "client": "Replies and acknowledgements in WeightClass Help are now signed \"Piper, Autoprod Manager\". Replies you have already received stay as they are."
-    }
-  },
-  {
-    "id": "global-pricing-12339",
-    "date": "2026-12-03",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Prices shown in your local currency",
-    "body": {
-      "coach": "Plan prices on the website and in the app are now shown in your local currency. Checkout still confirms the exact amount before you pay. Terms and privacy wording match. Nothing you've already saved changes.",
-      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "admin-social-12338",
-    "date": "2026-12-02",
-    "roles": [
-      "admin"
-    ],
-    "title": "Autoprod Admin: Social panel for every platform",
-    "body": {
-      "admin": "Autoprod Admin now shows followers, views, engagement and trial sign-ups (leads) for X, Instagram, Facebook, YouTube and Reddit, with a 7-day trend. Explanations and long breakdowns fold away so the numbers stay on screen. Internal only: never shown to coaches or clients."
-    }
-  },
-  {
-    "id": "login-smooth-12336",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Smoother log in",
-    "body": {
-      "coach": "Logging in, signing up and resetting your password no longer wait on the background spam check. If a check is ever needed you'll see a short message and a box to tick. Nothing you've saved changes.",
-      "client": "Logging in and resetting your password are smoother. If a quick spam check is ever needed you'll see a short message. Nothing you've saved changes."
-    }
-  },
-  {
-    "id": "signup-protect-12335",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Extra protection against spam sign-ups",
-    "body": {
-      "coach": "Sign-up, log in and password reset now include an extra security check to block spam accounts. It runs quietly in the background and does not change how you use the app.",
-      "client": "Log in and password reset now include an extra security check to block spam. It runs quietly in the background and does not change how you use the app."
-    }
-  },
-  {
-    "id": "global-12334",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Clearer prices and payments, wherever you are",
-    "body": {
-      "coach": "Plan prices on the website are now listed in Australian dollars, and checkout charges you in your local currency. Inside the app you see the exact amount you'll pay before checkout, and you can now switch plans from Manage billing. Payment options for your clients match where you are. Nothing you've already saved changes.",
-      "client": "Payment wording now matches the options your coach has set up. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "locale-12333",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Dates and prices fit where you are",
-    "body": {
-      "coach": "Dates now follow your device's language and region, and visitors we can't place see Australian dollars. Nothing you've already saved changes.",
-      "client": "Dates now follow your device's language and region."
-    }
-  },
-  {
-    "id": "legal-12332",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Updated terms and privacy wording",
-    "body": {
-      "coach": "We've updated a couple of lines in the Terms and Privacy pages so they speak to trainers and coaches everywhere. Nothing changes in how the app, payments or billing work.",
-      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "copy-12331",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Clearer wording on payments and currency",
-    "body": {
-      "coach": "We've updated a few lines on the public website so they speak to trainers and coaches everywhere: prices show in your local currency, and clients can pay with local methods such as bank transfer and e-wallets. Nothing changes in how payments or billing work.",
-      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "meta-12330",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Updated site description",
-    "body": {
-      "coach": "We've updated the public website description so it speaks to trainers and coaches everywhere. Nothing changes in how you use the app.",
-      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "enforce-12329",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Sign-ups are better protected",
-    "body": {
-      "coach": "Every new sign-up now goes through the server-side check, and confirmation emails can go out faster at busy times. Nothing changes in how you sign in.",
-      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "bizcard-12328",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Business accounts after the pilot",
-    "body": {
-      "coach": "Business and gym accounts can now choose how to pay from the Account page so their plan carries on after the free 30-day pilot. Nothing is charged during the pilot. Other plans are unchanged.",
-      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "business-12327",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Business and gym sign-ups, and prices in your currency",
-    "body": {
-      "coach": "Gyms and businesses with several branches can now start a free 30-day pilot straight from the sign-up page and list their branches, which they can add to, edit or remove later from the Account page. Prices now follow your country. Existing plans and prices are unchanged.",
-      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "surge-12326",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Smoother sign-ups at busy times",
-    "body": {
-      "coach": "Behind-the-scenes reliability improvements. When lots of people sign up at the same moment, new sign-ups now wait in a short queue and carry on automatically instead of showing an error. Nothing changes in how you use the app.",
-      "client": "Behind-the-scenes reliability improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "admininsights-12325",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Behind-the-scenes improvements",
-    "body": {
-      "coach": "Behind-the-scenes improvements to our own reporting. Nothing changes in how you use the app.",
-      "client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "visitinsights-12324",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Privacy and reliability updates",
-    "body": {
-      "coach": "Behind-the-scenes updates. Our public website now also records, anonymously, how long visitors stay and which sections they look at, and ignores link-preview bots. Nothing changes in how you use the app.",
-      "client": "Behind-the-scenes updates. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "visitstats-12323",
-    "date": "2026-12-02",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Privacy and reliability updates",
-    "body": {
-      "coach": "Behind-the-scenes updates. Our public website now records anonymous visit statistics (page and approximate country only). Nothing changes in how you use the app.",
-      "client": "Behind-the-scenes updates. Nothing changes in how you use the app."
-    }
-  },
-  {
-    "id": "companies-12322",
-    "date": "2026-12-01",
-    "roles": [
-      "coach"
-    ],
-    "title": "New Companies plan for multi-branch gyms",
-    "body": {
-      "coach": "A new Companies (multi-branch) plan is on the pricing page for gym groups. It is quoted from A$99 per branch per month, with volume discounts, a yearly invoice option and a 30-day pilot for one or two branches. Tap Contact us to send an enquiry — there is no card checkout for this plan."
-    }
-  },
-  {
-    "id": "security-12321",
-    "date": "2026-12-01",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Security improvements",
-    "body": {
-      "coach": "Behind-the-scenes security improvements to help protect the app. Nothing changes in how you use it.",
-      "client": "Behind-the-scenes security improvements to help protect the app. Nothing changes in how you use it."
-    }
-  },
-  {
-    "id": "intl-12320",
-    "date": "2026-11-30",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Ready for clients in any country",
-    "body": {
-      "coach": "Client sign-up now picks up the client's country: phone numbers in international format, the right address fields, and lb and ft/in for US clients (still saved in kg and cm). Book me shows your packages in the currency you choose in Settings, with more currencies to pick from. Reminders, challenges and nudges follow each new client's own time zone. Clients who joined before this update keep their original time zone.",
-      "client": "Sign-up now asks for your country, so your phone number, address and units fit where you live. Dates in the app follow your own time zone."
-    }
-  },
-  {
-    "id": "sync-help-tidy-12319",
-    "date": "2026-11-30",
-    "roles": [
-      "coach"
-    ],
-    "title": "Faster sign-in on a new device, safer Help",
-    "body": {
-      "coach": "Signing in on a new phone or browser no longer re-sends logs you already saved. Passwords or codes typed into WeightClass Help are now hidden for coaches too. The low-resolution photo note shows the photo's real size."
-    }
-  },
-  {
-    "id": "photos-lowres-note-all",
-    "date": "2026-11-30",
-    "roles": [
-      "coach"
-    ],
-    "title": "Low-res note on every older photo",
-    "body": {
-      "coach": "When you open an older low-resolution progress photo full size, the note explaining why it looks blurry now shows for every one of them, including photos re-shared from a client's phone after 27 Nov."
-    }
-  },
-  {
-    "id": "coach-help-chat",
-    "date": "2026-11-30",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "WeightClass Help for coaches",
-    "body": {
-      "coach": "You can now message WeightClass Help from your dashboard or the Chat screen — the same place you open client chats. Ask a how-to question or report an app problem and attach a screenshot if you can. Common questions are answered straight away; anything else is picked up by us and we’ll reply in that thread. Your Help chat is private to you. Client reports stay in their own Help threads, which you cannot see.",
-      "client": "WeightClass Help in Chat is unchanged. Your reports still go to Autoprod, not to your coach’s client chat."
-    }
-  },
-  {
-    "id": "photos-lowres-label",
-    "date": "2026-11-30",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Blurry older photos are now labelled",
-    "body": {
-      "coach": "Progress photos saved by older versions of the app (before 27 Nov) were stored small, so they look blurry when enlarged and can't be made sharper. They now show a Low-res label, and the photo screen tells you when to ask the client for a new one. New photos are saved at full quality. Chat photo previews are sharper too.",
-      "client": "Photos saved by an older version of the app were stored at low quality, so they look blurry. If your latest photo is one of them, the Progress page now asks you to take a new one. New photos are saved at full quality."
-    }
-  },
-  {
-    "id": "neon-app-look",
-    "date": "2026-11-30",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "A more energised look",
-    "body": {
-      "coach": "The coach app has a darker, more energised look, with green streaks and a refreshed logo. Buttons, success ticks and error colours work the same way as before.",
-      "client": "Your app has a darker, more energised look, with green streaks and a refreshed logo. Buttons, success ticks and error colours work the same way as before."
-    }
-  },
-  {
-    "id": "photos-2048",
-    "date": "2026-11-30",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Sharper photos",
-    "body": {
-      "coach": "New progress photos and chat photos now upload at up to 2048 pixels on the long edge, the right way up, and open full size when you tap them. Small previews are sharper too. Photos uploaded before this update stay at their original lower size and can't be made sharper, so ask the client to upload them again if you need a clear copy. Photos stay between you and that client only.",
-      "client": "New progress photos and chat photos now go to your coach at up to 2048 pixels, the right way up, so they look clear. Photos you sent before this update stay at their old size. Add them again if you want your coach to have a sharper copy. Your coach only, never other clients."
-    }
-  },
-  {
-    "id": "first-client-checklist",
-    "date": "2026-11-30",
-    "roles": [
-      "coach"
-    ],
-    "title": "Getting started checklist and trial reminders",
-    "body": {
-      "coach": "New coaches see a short checklist on the Dashboard: add your first client, send their app link, give them a program, log a first weigh-in and set up how clients pay you. Steps tick off by themselves and the list goes away when you are done (or tap Hide). In the last 3 days of a free trial you also get a reminder in the app and by email. Login and password emails now carry the WeightClass HQ logo."
-    }
-  },
-  {
-    "id": "trial-once",
-    "date": "2026-11-29",
-    "roles": [
-      "coach"
-    ],
-    "title": "One free trial",
-    "body": {
-      "coach": "The 7-day free trial is once per coach. If you cancel and subscribe again, you go straight to paid – there is no second trial."
-    }
-  },
-  {
-    "id": "unknown-client-name",
-    "date": "2026-11-29",
-    "roles": [
-      "coach"
-    ],
-    "title": "Clearer names",
-    "body": {
-      "coach": "Clients without a name now show as Unknown client, so the dashboard no longer leaves a blank. A couple of leftover “on this phone” lines were also updated."
-    }
-  },
-  {
-    "id": "data-syncs-copy",
-    "date": "2026-11-29",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Your data syncs securely",
-    "body": {
-      "client": "A few lines of wording now say clearly that your data syncs securely to your account.",
-      "coach": "The sidebar and Settings no longer say data stays only on this device. Your data syncs securely to your account."
-    }
-  },
-  {
-    "id": "tidy-up-v1239",
-    "date": "2026-11-29",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Behind-the-scenes tidy-up",
-    "body": {
-      "client": "Behind-the-scenes tidy-up for speed and reliability.",
-      "coach": "Behind-the-scenes tidy-up for speed and reliability."
-    }
-  },
-  {
-    "id": "help-privacy",
-    "date": "2026-11-29",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Safer Help",
-    "body": {
-      "client": "WeightClass Help now reminds you never to type your password or login codes, and hides them if one slips in. Trial sign-up also says clearly that no card is needed.",
-      "coach": "WeightClass Help now hides passwords and login codes if a client types one. Sign-up shows each plan's price and says no card is needed to start."
-    }
-  },
-  {
-    "id": "autoprod-ad-videos",
-    "date": "2026-11-28",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "New from Autoprod",
-    "body": {
-      "client": "New from Autoprod: see WeightClass HQ in 30 seconds.",
-      "coach": "New from Autoprod: see WeightClass HQ in 30 seconds."
-    },
-    "video": [
-      {
-        "src": "media/ad1-phone.mp4",
-        "poster": "media/ad1-phone.jpg",
-        "caption": "New from Autoprod: see WeightClass HQ in 30 seconds"
-      },
-      {
-        "src": "media/ad2-phone.mp4",
-        "poster": "media/ad2-phone.jpg",
-        "caption": "New from Autoprod: everything a coach needs, in one app"
-      },
-      {
-        "src": "media/ad3-phone.mp4",
-        "poster": "media/ad3-phone.jpg",
-        "caption": "New from Autoprod: your client logs a set, you see it straight away"
-      }
-    ]
-  },
-  {
-    "id": "brand-kit-polish",
-    "date": "2026-11-25",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Brand Kit polish",
-    "body": {
-      "coach": "The studio leaderboard now fills in after it loads, Brand Kit settings won’t overwrite a saved profile if the card was still blank, and a few booking, certification, and payment-receipt details are tidier — including Book me text that stays readable on a dark brand colour, and Mark paid refusing a zero amount.",
-      "client": "Share cards, the review stars, and Pay your coach are a little easier to use on a phone. Bank transfer references can include letters, and a receipt stays on screen if sending it doesn’t go through."
-    }
-  },
-  {
-    "id": "coach-brand-kit-studio",
-    "date": "2026-11-25",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Coach Brand Kit (Studio)",
-    "body": {
-      "coach": "Studio (and complimentary full-access accounts) can now publish a studio page that lists coaches under one gym brand, let clients add a home-screen app with your name and logo, run a studio leaderboard next to team challenges, and optionally hide “Powered by WeightClass”. Pro coaches see a locked preview and can unlock with Studio.",
-      "client": "If your coach is on Studio, you may see a studio leaderboard of first names and last-7-days workouts, and if you add the app to your home screen it can use their studio name and logo. “Powered by WeightClass” stays unless they have chosen to hide it."
-    }
-  },
-  {
-    "id": "coach-brand-kit-pro",
-    "date": "2026-11-25",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Coach Brand Kit (Pro)",
-    "body": {
-      "coach": "Pro and Studio (and complimentary full-access accounts) can now list packages and prices on the public profile, let a prospect Book me and join as a client (they pay you by bank transfer or e-wallet in the app), collect star reviews from real clients, send branded PB and weekly recap share cards, and set a custom welcome with onboarding questions. Growth coaches see a locked preview and can unlock with Pro. Starter and Growth share cards still use WeightClass branding.",
-      "client": "If your coach is on Pro or Studio, you can leave a star review on their public profile (no name is shown) and share a PB or weekly recap card with their logo. New clients may see a custom welcome and a few extra sign-up questions. Book me on a public profile brings you into the app as their client, where Pay your coach still uses your coach's payment details — no money moves through Autoprod."
-    }
-  },
-  {
-    "id": "coach-brand-kit",
-    "date": "2026-11-25",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Coach Brand Kit (Growth)",
-    "body": {
-      "coach": "Growth, Pro and Studio (and complimentary full-access accounts) can now publish a public coach profile, apply a logo and brand colour to the client app, and share a transformations wall after each client agrees. Starter coaches see a locked preview and can unlock with Growth. Autoprod Admin can add a verified-coach badge after certifications are uploaded.",
-      "client": "If your coach has set a logo or brand colour, you'll see it in the app header and on the welcome screen. You can choose whether a before-and-after photo appears on their public profile — it's off until you agree, no name is shown, and you can turn it off any time."
-    }
-  },
-  {
-    "id": "pay-bank-transfer",
-    "date": "2026-11-25",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Pay by bank transfer",
-    "body": {
-      "coach": "You can now add bank details in Settings. Clients see them on Pay your coach, upload a receipt, and you mark it paid as usual. No money moves through Autoprod.",
-      "client": "If your coach has added bank details, they appear on Pay your coach. Upload a receipt after you transfer. No money moves through Autoprod."
-    }
-  },
-  {
-    "id": "pay-your-coach",
-    "date": "2026-11-25",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Pay your coach",
-    "body": {
-      "coach": "Clients can now pay you in the app, then upload a receipt for you to mark paid or not received. Set your details and a default fee in Settings. Receipt photos stay private. No money moves through Autoprod.",
-      "client": "Pay your coach has a clearer home in the app. Pay using your coach's details, upload a receipt, and you'll see when it's marked paid. No money moves through Autoprod."
-    }
-  },
-  {
-    "id": "statement-autoprod",
-    "date": "2026-11-25",
-    "roles": [
-      "coach"
-    ],
-    "title": "How the plan shows on your bank statement",
-    "body": "Your WeightClass HQ plan charge appears on your bank statement as LINK.COM* AUTOPROD. You'll also see this note on Your plan."
-  },
-  {
-    "id": "snap-meal-coach-self",
-    "date": "2026-11-24",
-    "roles": [
-      "coach"
-    ],
-    "title": "Log your own meals",
-    "body": "On Home, tap My food to open your own food log. Snap meal is there next to Search food and Barcode, separate from your clients."
-  },
-  {
-    "id": "sending-bar-sendable",
-    "date": "2026-11-24",
-    "roles": [
-      "coach"
-    ],
-    "title": "Sending bar only counts real items",
-    "body": "The sending bar now only counts logs that can actually be sent to a client. Demo data no longer leaves it stuck on screen."
-  },
-  {
-    "id": "snap-meal",
-    "date": "2026-11-24",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Snap a meal photo",
-    "body": {
-      "coach": "You and your clients can now snap a photo of a meal and we'll estimate the foods and macros. Check the amounts, then save — it goes on the shared food log.",
-      "client": "You can now snap a photo of your meal and we'll estimate the foods and macros. Check the amounts, then save — it goes on your food log for you and your coach."
-    }
-  },
-  {
-    "id": "rate-the-app",
-    "date": "2026-11-24",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Rate the app",
-    "body": "You'll find Rate the app in Settings. It's one to five stars and an optional note, and it only appears as a prompt on a calm open – never in the middle of a workout."
-  },
-  {
-    "id": "exercise-names",
-    "date": "2026-11-24",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Exercise names in Progress",
-    "body": "Exercise names now stay on your past records in Progress, including ones that were typed in rather than picked from the list."
-  },
-  {
-    "id": "weekly-reel",
-    "date": "2026-11-23",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Weekly progress reel",
-    "body": "On Progress, tap Make reel for a short recap of this week — sessions, weight change, PBs and up to two photos. It's made on your phone, so you can share or save it without uploading."
-  },
-  {
-    "id": "voice-cues",
-    "date": "2026-11-23",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Coach voice cues",
-    "body": {
-      "coach": "You can record a short voice cue (up to 30 seconds) on an exercise when you edit a client's routine. They'll hear it in their workout.",
-      "client": "If your coach leaves a voice cue on an exercise, tap Coach cue in your workout to hear it."
-    }
-  },
-  {
-    "id": "plateau-alerts",
-    "date": "2026-11-23",
-    "roles": [
-      "coach"
-    ],
-    "title": "Plateau alerts",
-    "body": "You'll get a card when a client's progress stalls, with a suggested tweak to try."
-  },
-  {
-    "id": "team-challenges",
-    "date": "2026-11-23",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Team challenges",
-    "body": {
-      "coach": "You can set up a steps, streak or workouts challenge between clients. Everyone sees the same live leaderboard.",
-      "client": "If your coach starts a team challenge, you'll see the live leaderboard in your app."
-    }
-  },
-  {
-    "id": "load-light",
-    "date": "2026-11-23",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Load-light and offline",
-    "body": "The app keeps working on slow or patchy data. Anything you log while offline is sent when you're back, and you can turn Load-light on in Settings."
-  },
-  {
-    "id": "coach-logs",
-    "date": "2026-11-23",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "From your coach",
-    "body": {
-      "coach": "When you log a workout, food or progress for a client, they now see it in their app, marked From your coach.",
-      "client": "When your coach logs a workout, food or progress for you, it shows in your app as From your coach."
-    }
-  },
-  {
-    "id": "rewards-track",
-    "date": "2026-11-23",
-    "roles": [
-      "client"
-    ],
-    "title": "Today's track and rewards",
-    "body": "Today's track moves as you tick off your daily goals, and you can earn rewards for staying consistent."
-  },
-  {
-    "id": "realtime-chat",
-    "date": "2026-11-23",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Chat, photos and voice notes",
-    "body": "Chat now updates as messages arrive, and you can send photos and voice notes."
-  },
-  {
-    "id": "send-feedback",
-    "date": "2026-11-23",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Send feedback",
-    "body": "There's a Send feedback button in the app if you need to report an issue, raise a concern or suggest an idea."
-  },
-  {
-    "id": "photo-gallery",
-    "date": "2026-11-23",
-    "roles": [
-      "client"
-    ],
-    "title": "Progress photos from your gallery",
-    "body": "When you add a progress photo, you can take a new one or upload one from your gallery."
-  },
-  {
-    "id": "photo-auto-share-coach",
-    "date": "2026-11-27",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Progress photos go to your coach",
-    "body": {
-      "coach": "When a client adds a new progress photo, it now appears on their Photos tab automatically. Older photos still on their phone stay private until they tap Share with coach.",
-      "client": "New progress photos are shared with your coach automatically — your coach only, never other clients. Photos already on this phone stay private until you tap Share with coach."
-    }
-  },
-  {
-    "id": "sharper-progress-photos",
-    "date": "2026-11-27",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Sharper progress photos",
-    "body": {
-      "coach": "New progress photos from the client app are sent in a sharper size (about 1600 pixels on the long edge) so they stay clear on a phone and on the Photos tab. Photos already on your dashboard stay as they are — ask the client to re-upload, or tap Share with coach, for a sharper copy. Other clients never see them.",
-      "client": "New progress photos are sent to your coach in a sharper size — your coach only, never other clients. Photos you already shared stay as they are; add them again if you want a sharper copy on your coach’s dashboard."
-    }
-  },
-  {
-    "id": "weightclass-help-chat",
-    "date": "2026-11-28",
-    "roles": [
-      "coach",
-      "client"
-    ],
-    "title": "Help in Chat",
-    "body": {
-      "client": "If something in the app isn’t working, open Chat and go to WeightClass Help. Describe the problem and attach a screenshot if you can. We’ll pick it up and get it fixed quickly. — Piper, Autoprod Manager",
-      "coach": "Clients can report an app problem in WeightClass Help, pinned at the top of their Chat. Those reports go to Autoprod, not to your client Chat. Training messages are unchanged."
-    }
-  }
+{
+"id": "client-tiers-breakdown-12395",
+"date": "2026-12-15",
+"roles": [
+"coach",
+"solo",
+"client"
+],
+"title": "Every plan explained on the home page",
+"body": "The home page now explains each plan: free clients who join through a coach, Solo, the 7-day coach trial, Starter, Growth, Pro and Studio, with client limits and how coaches and clients work together."
+},
+{
+"id": "client-keeps-records-12395",
+"date": "2026-12-15",
+"roles": [
+"client",
+"solo"
+],
+"title": "If your coach lets you go, you keep your records",
+"body": "If your coaching ends, all your records stay yours. You can keep viewing and logging for 14 days, then continue on Solo to keep logging. Your history always stays viewable."
+},
+{
+"id": "client-extras-12395",
+"date": "2026-12-15",
+"roles": [
+"coach",
+"client"
+],
+"title": "Camera form check and Hybrid Race plans for clients",
+"body": "Clients who join a coach from now on get the camera form check and Hybrid Race plans when their coach is on Growth or above. Clients who joined earlier keep what they already have."
+},
+{
+"id": "billing-message-12394",
+"date": "2026-12-15",
+"roles": [
+"coach",
+"solo"
+],
+"title": "Clearer billing messages",
+"body": "If you tap Manage billing before you have a subscription, you now see a plain message that you are on a free trial and can choose a plan when you are ready. Other billing errors now say what to do next."
+},
+{
+"id": "client-finish-later-12393",
+"date": "2026-12-14",
+"roles": [
+"client"
+],
+"title": "Finish your sign-up later",
+"body": "New clients can tap Finish later on the sign-up questions and start using the app straight away. A reminder on Today lets you finish the sign-up any time."
+},
+{
+"id": "hybrid-landing-12393",
+"date": "2026-12-14",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Hybrid Race",
+"body": "Hybrid Race is here: training plans for Beginner (8 weeks), Intermediate (10 weeks) and Advanced (12 weeks), race simulations, station PBs and an optional leaderboard."
+},
+{
+"id": "coach-client-sync-12393",
+"date": "2026-12-14",
+"roles": [
+"coach"
+],
+"title": "Clients sync across devices",
+"body": "Clients you add now appear on all your devices straight away. Clients deleted on one device are removed from your other devices too."
+},
+{
+"id": "seg-board-close-12392",
+"date": "2026-12-14",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Tidier segment leaderboard",
+"body": "Tidied the segment leaderboard window so it has a single Close button."
+},
+{
+"id": "runplus-hybrid-12391",
+"date": "2026-12-14",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Hybrid Race, plus routes, segments, heatmaps and live location",
+"body": "Two big additions. Hybrid Race (in Progress) lets you simulate the run-and-station fitness race format: 8 × 1 km runs, each followed by a station (ski erg, sled push, sled pull, burpee broad jumps, row, farmers carry, sandbag lunges, wall balls), as a full, half, quarter or custom race. A big timer guides you through every run, station and transition, with splits, a goal pace and how far ahead or behind you are. Run outside with GPS or on a treadmill, and pick your division (Open, Pro, Doubles or Relay; women, men or mixed) to see the weights in kg and lb. You also get station PBs, run pace under fatigue (first run vs last), a predicted finish and your history. Three training plans (beginner 8 weeks, intermediate 10, advanced 12) are in the Workout library, so coaches can assign them and see their clients' splits and plan adherence in the Cardio tab. Leaderboards are optional and off until you turn them on. Four new exercises (burpee broad jump, sandbag lunge, run, treadmill run) come with How to guides and the camera form check. Running also got an upgrade. Tap Routes on the Runs tab to get a loop or out-and-back of the distance you choose, starting where you are, anywhere in the world, then follow it on the map with an alert if you go off route. Make segments from any run and every run that covers one gets a time, PRs and a leaderboard (Everyone or just your coach's team; you choose whether to appear, and your privacy zone is never shared). See all your routes on a personal heatmap. Turn on Share my live location before a run to send a link that shows where you are until you finish, and your coach can watch too. The screen now stays on while you record where your phone allows it, and if GPS pauses (for example because the screen locked) the run says so honestly instead of guessing. You can also install WeightClass on your home screen in a few taps for a full-screen app."
+},
+{
+"id": "form-every-12390",
+"date": "2026-12-14",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Check my form on every exercise",
+"body": "The camera form check (beta) now works on every exercise in the library, not just six lifts. Tap Check my form on any exercise, in the workout player or on its How to sheet, and it opens set up for that exercise, with the best camera angle to use. It counts your reps (or times your hold on planks, wall sits and carries), gives live tips for that movement, like keeping your elbows pinned on curls or your hips level in a plank, and scores the set out of 100. One-arm and one-leg moves follow the side that's working. On machines, lying or seated moves, fast lifts and cardio a phone camera can't see everything, so the setup screen says so and it only scores what it can check: range, tempo and rhythm. Coaches get it in My training too. As before, no video is saved or uploaded: only the score and the tip are saved with your set. Also fixed: links that open a set screen, such as Progress, now go there even after a reload."
+},
+{
+"id": "back-library-12389",
+"date": "2026-12-14",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Back button fixed, new Library tab",
+"body": "Your phone's back gesture and back button now stay inside the app: back goes to the screen you were on before, or closes the open pop-up, and never drops you on the log-in page while you're signed in. Reloading keeps you on the same screen. There's a new Library tab with every exercise (search it, or filter by muscle group and equipment) and the ready-made workouts. Every exercise has a How to button, in the Library, on your routine and during a workout. Routine is tidier: a week strip, today's workout up top and other days folded away. Squats, deadlifts, lunges, push-ups, overhead presses and rows now show a Check my form button at the top of the exercise in the workout player and on the How to sheet; it opens the camera form check already set to that lift. Coaches get Library in the main menu, a back arrow on client pages, and the same buttons in My training."
+},
+{
+"id": "tidy-tabs-12386",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Tidier tabs",
+"body": "Progress now opens on a short overview (this week, latest PB, weight, runs, form score, badges) with tabs for Strength, Body, Runs, Form and Awards, and it remembers the tab you used last. Today shows the key cards first and tucks the extras under More on Today. Coaches get grouped client tabs with sub-tabs, a Quick actions fold, folded long cards, and a tidier Dashboard and Settings. The Settings gear is now always visible, on every screen. Nothing was removed."
+},
+{
+"id": "solo-nudges-12385",
+"date": "2026-12-13",
+"roles": [
+"solo"
+],
+"title": "Motivation nudges",
+"body": "Training solo? WeightClass HQ now cheers you on: a friendly nudge if you miss your usual training days, a high-five for wins like a new PB, weeks in a row or a running milestone (with a card you can share), and a short Sunday recap with next week's goal. At most 3 a week, timed to when you usually train and never in your quiet hours. Change or switch them off in Settings › Motivation nudges."
+},
+{
+"id": "form-check-12384",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Camera form check (beta)",
+"body": "Prop your phone up and do your set: the camera counts your reps and gives live tips for squat, deadlift, lunge, push-up, overhead press and row, on screen and out loud. Each set gets a form score out of 100 with its top tip. It all runs on your phone, so no video is saved or uploaded. Start it from the workout player or Progress. Coaches see their clients' form scores. A guide only, not medical advice."
+},
+{
+"id": "run-wear-12383",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Watch files and heart-rate straps",
+"body": "Import runs and rides straight from your watch as FIT files (as well as GPX and TCX), with heart rate, cadence and heart-rate zones. On Android or a computer, pair a Bluetooth heart-rate strap to see live heart rate and zones while you run or work out."
+},
+{
+"id": "run-track-12382",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Record your runs with GPS",
+"body": "Record runs, walks and rides with live pace, km splits, auto-pause and spoken km updates. See your route on a map, splits, climb and best efforts, chase running PBs and a weekly distance goal, and import GPX or TCX files from your watch. Your start and finish are always hidden from others. Coaches see their clients' runs and can give kudos."
+},
+{
+"id": "body-comp-12381",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Body composition tracking",
+"body": "Log weight, body fat %, muscle mass and more from a smart scale, InBody or DEXA scan, or a tape-measure estimate. See weight, body fat and fat vs lean mass trends on Progress. Coaches see each client's trends on their profile."
+},
+{
+"id": "face-clear-12380",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Moving guides: face always clear",
+"body": "Front squat and the other front-rack lifts now show a proper rack (elbows forward and level, bar on the shoulders). Across all 188 guides, an arm, plate, dumbbell or kettlebell no longer hides the lifter's face."
+},
+{
+"id": "front-rack-12379",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Front squat guide clearer",
+"body": "In the moving guides, the plate on front squats, thrusters, cleans and overhead presses no longer covers the lifter's face, so the head and the bar position are easy to see."
+},
+{
+"id": "bar-placement-12378",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Back squat bar position fixed",
+"body": "In the moving guides, the bar for back squats and other back-loaded lifts now sits on the upper back behind the neck, with the plate behind the lifter. The stationary bike guide now shows a handlebar."
+},
+{
+"id": "moving-guides-12377",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Every exercise now moves",
+"body": "Tap How to on any exercise to see a person doing the full movement on a loop, with the right gear: bench, cable machine, dumbbells, kettlebell, bar or mat. The working muscles light up as the rep plays and holds like the plank breathe on a steady glow. Your own custom exercises get the closest matching movement. Tap the figure to pause."
+},
+{
+"id": "moving-guides-12376",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client",
+"coach"
+],
+"title": "Moving exercise guides",
+"body": "Tap How to on Back squat, Bench press, Deadlift or Barbell row to see a lifter doing a full rep on a loop. The muscles doing the work light up on the figure and on the body map as the rep plays, and the matching step is highlighted. Tap the figure to pause. More exercises are coming."
+},
+{
+"id": "settings-12375",
+"date": "2026-12-13",
+"roles": [
+"solo",
+"client"
+],
+"title": "Settings, and a smoother screen",
+"body": "There is now a Settings gear at the top of the app. Tap it for your account and plan, reminders, light or dark, your routine and goals, feedback, help and log out. The screen also stays still when it refreshes, with no flashing and no jumping back to the top."
+},
+{
+"id": "solo-challenges-12374",
+"date": "2026-12-13",
+"roles": [
+"solo"
+],
+"title": "Challenges, goals and new badges",
+"body": "Your Today screen now has Challenges: monthly squat, bench and deadlift volume, workouts this month, and a weekly streak. Anyone can join, no coach needed. Scores come from the workouts you log, and boards show only your board name and score. Leave any time. Set your own goals too, like a target lift or workouts each week, and watch the bar fill as you train. There are more badges to earn as well: 250 workouts, 8, 26 and 52-week streaks, and 5, 25 and 50 PBs."
+},
+{
+"id": "client-challenges-12374",
+"date": "2026-12-13",
+"roles": [
+"client"
+],
+"title": "Official challenges in the Feed",
+"body": "Feed > Challenges now has official monthly and weekly challenges: squat, bench and deadlift volume, workouts this month, and a weekly streak. Join if you like. Scores come from the workouts you log, and boards show only your Feed name and score. There are also more badges to earn: 250 workouts, longer streaks and more PBs."
+},
+{
+"id": "food-library-guides-12373",
+"date": "2026-12-12",
+"roles": [
+"coach",
+"client",
+"solo"
+],
+"title": "Food, workouts and how-to guides",
+"body": "Food logging has a much larger list, including Australian staples and common packaged foods, plus grams or millilitres and fibre next to calories, protein, carbs and fat. Your own foods and recipes are still there, and you can still edit a logged item. Training has a workout library: filter by goal, level, equipment and muscle group. Coaches can assign one to a client. If you train solo, you can start or save one. Every exercise has a how-to with the muscles it works highlighted. The website questions now say who each plan is for: Solo lifters pay for Solo, coaches pay for a coach plan, and clients of a coach do not pay WeightClass."
+},
+{
+"id": "solo-exercises-12372",
+"date": "2026-12-11",
+"roles": [
+"coach",
+"solo"
+],
+"title": "188 built-in exercises, now with search",
+"body": "The exercise library has grown from 48 to 188 common gym exercises, each with its muscle group and equipment. In My routine, type a word like row, curl or squat to find one and add it in a tap. Your own exercises, logs and PBs stay exactly as they were."
+},
+{
+"id": "landing-clips-12371",
+"date": "2026-12-11",
+"roles": [
+"coach"
+],
+"title": "See WeightClass HQ in action",
+"body": "The WeightClass HQ website now has three short clips that show how it works, so you can share the page with clients and other coaches. The app itself is unchanged."
+},
+{
+"id": "private-files-12370",
+"date": "2026-12-11",
+"roles": [
+"coach",
+"client",
+"solo"
+],
+"title": "Chat photos and receipts are even more private",
+"body": "Photos, videos, voice notes and payment receipts in chat now open through short-lived private links that only you and your coach can get. Nothing changes in how you use the app."
+},
+{
+"id": "photo-storage-12369",
+"date": "2026-12-11",
+"roles": [
+"coach",
+"client",
+"solo"
+],
+"title": "Progress photos stored safely in your account",
+"body": "Progress photos are now kept in secure cloud storage, and your phone keeps small previews, so the app stays quick and every save goes through. Tap a photo to see it full size."
+},
+{
+"id": "starter-routine-12367",
+"date": "2026-12-08",
+"roles": [
+"solo"
+],
+"plans": [
+"solo"
+],
+"title": "One-tap starter routine",
+"body": "New to training or short on time? On Today, tap \"Use a starter routine\" for three simple full-body days a week (Mon, Wed, Fri), ready to train straight away. You can change any exercise later in My routine."
+},
+{
+"id": "push-followups-12363",
+"date": "2026-12-08",
+"roles": [
+"coach",
+"client",
+"solo"
+],
+"title": "Choose your big update pings",
+"body": "Under Phone notifications there is now a separate \"Big update pings\" switch, so you can keep chat notifications on and turn the pings for big WeightClass HQ updates off, or the other way round. Coaches with no clients yet can now turn on phone notifications too."
+},
+{
+"id": "update-notify-12361",
+"date": "2026-12-08",
+"roles": [
+"coach",
+"client",
+"solo"
+],
+"title": "You'll now know when WeightClass HQ updates",
+"body": "After an update, a small bar says WeightClass HQ has been updated and takes you straight to What's New. A red dot sits on What's New until you've read it, and it clears on all your devices. If you've turned on phone notifications, you also get a short ping for big updates only."
+},
+{
+"id": "solo-wording-12359",
+"date": "2026-12-08",
+"roles": [
+"solo"
+],
+"plans": [
+"solo"
+],
+"title": "Solo screens now talk to you, not a coach",
+"body": "Training solo? Your Today, Food, Routine and Progress screens no longer mention a coach. Photos are private to you, and replies from WeightClass Help now show on Today."
+},
+{
+"id": "solo-help-12358",
+"date": "2026-12-08",
+"roles": [
+"solo"
+],
+"plans": [
+"solo"
+],
+"title": "Help is now a tab in your app",
+"body": "Training solo? Tap Help at the bottom of the screen to message WeightClass Help about anything in the app that isn’t working, with a screenshot if you like. It’s just you and WeightClass Help, with no coach chat."
+},
+{
+"id": "ranks-12357",
+"date": "2026-12-08",
+"roles": [
+"client",
+"solo",
+"coach"
+],
+"title": "Leaderboards in the Feed: Ranks and Live",
+"body": "Open Feed, then Ranks, to see 8 boards (most active, weekly streak, total workouts, PBs, volume, habits, consistency and strength vs bodyweight) worldwide, in your country and among your connections. Live shows progress from people who chose to share it. You’re not on any board until you turn it on, Strength is a separate choice, and you can turn either off any time. Your rank counts only people who joined that board.",
+"needs": "lb"
+},
+{
+"id": "mytraining-12357",
+"date": "2026-12-08",
+"roles": [
+"coach"
+],
+"title": "My training: your own workouts, food and Feed",
+"body": "The My food card on Home is now My training. Log your own workouts and meals and use your own Feed, all kept separate from your clients. Tap ← Coach app to come back."
+},
+{
+"id": "help-start-12354",
+"date": "2026-12-06",
+"roles": [
+"coach",
+"client",
+"solo"
+],
+"title": "A message from WeightClass Help, in your Help chat",
+"body": "If WeightClass Help writes to you — an update, a reminder, or a follow-up — it appears in your existing Help chat, even if you have not written in first. The Chat tab and the Help entry show an unread badge until you open it. Your own Help questions stay in that same conversation."
+},
+{
+"id": "quiet-12353",
+"date": "2026-12-06",
+"roles": [
+"coach"
+],
+"title": "Spot clients who go quiet",
+"body": "A new Needs attention card at the top of your dashboard lists any client who has not logged for 3 days or more, with how long they have been quiet and what they last logged. Tap Message to open their chat with a friendly note ready to send. You also get a notice the first time a client goes quiet. Your clients now get a short, friendly check-in on the evening of their second quiet day, and a welcome back when they start logging again."
+},
+{
+"id": "journey-12352",
+"date": "2026-12-06",
+"roles": [
+"coach",
+"solo"
+],
+"title": "Dates in your own time zone",
+"body": "Trial, grace and plan dates now show in the time zone where you live. Your 7-day free trial stays card-free: you only pick a plan and pay after it ends, if you want to keep going. Sign-in and sign-up screens are a little tidier too."
+},
+{
+"id": "fab-clear-12351",
+"date": "2026-12-04",
+"roles": [
+"coach"
+],
+"title": "Nothing hidden behind the + button",
+"body": "On phones, the cards on the coach home screen now leave room on the right for the floating + button, so it no longer sits on top of any text or button as you scroll. In the \"Get started with your first client\" checklist, each step's title now fits on one line again, with its button underneath on the right."
+},
+{
+"id": "clear-locks-12350",
+"date": "2026-12-04",
+"roles": [
+"coach",
+"solo"
+],
+"title": "Clearer messages when access is paused",
+"body": "If a paid plan's renewal did not go through, the note now says \"Your plan has paused. Pick a plan to pick up where you left off.\" instead of \"Your trial has finished\". The Solo locked pop-up now shows its title once. On phones, the floating + button no longer covers the \"Set up\" button in the coach checklist. The business pilot finished note now uses the same calm style as the grace note."
+},
+{
+"id": "leftovers-12349",
+"date": "2026-12-04",
+"roles": [
+"coach",
+"solo"
+],
+"title": "Clearer notes after the free trial",
+"body": "After the 2-day grace period, the app and the Account page now show a calm note: \"Your trial has finished. Pick a plan to pick up where you left off. Your clients and progress are saved.\" with a \"Choose my plan\" button. The Account page now shows billing details only once a plan is paid. On the business pilot page, the Billing row now says \"Choose how to pay when your pilot ends. Or ask us for an invoice.\" On phones, the floating + button no longer sits on top of the note at the top of the coach app."
+},
+{
+"id": "softer-grace-12348",
+"date": "2026-12-04",
+"roles": [
+"coach",
+"solo"
+],
+"title": "A friendlier note when your free trial ends",
+"body": "When your free trial ends, the note at the top of the app and on the Account page now says \"Enjoying WeightClass HQ? 💪 Pick a plan to keep going. Your clients and progress stay just as they are.\" with a \"Choose my plan\" button and, in smaller text, how long your access stays open, in your own time zone. The payment-methods question on the website FAQ and the Brand Kit upgrade buttons in Settings are hidden during the free trial and shown again after it ends."
+},
+{
+"id": "trial-tier-tz-12347",
+"date": "2026-12-04",
+"roles": [
+"coach"
+],
+"title": "Your chosen plan and your own time zone",
+"body": "The plan you pick on the pricing page now carries through to your account, even if you open the confirmation link or log in on another device. Your account also stores your own time zone from your device when you sign up, and on your next login if it was empty. WeightClass Help no longer suggests adding a card before the trial ends, and during an active trial the Account page no longer shows a card row. Payment is still asked only when the trial ends."
+},
+{
+"id": "admin-dated-12346",
+"date": "2026-12-04",
+"roles": [
+"admin"
+],
+"title": "Admin page: every section by day, month or year, with social post markers",
+"body": "Visitors, Social and a new Sign-ups / leads section on the Autoprod Admin page now have Day, Month and Year views with a date picker and previous / next buttons. Each view shows a dated table (and a small chart for visits and sign-ups) for Sydney days, months or years. Social posts recorded by the collector are marked on their day with the platform, the Sydney time and a link, next to the website visits and sign-ups on that day and the next two days, plus an uplift against the average of the days before. Where the collector has no snapshot or no date for a platform, the page says so instead of filling anything in. Bots stay only in \"bots ignored\"."
+},
+{
+"id": "trial-nocard-12345",
+"date": "2026-12-04",
+"roles": [
+"coach"
+],
+"title": "7-day free trial, no card needed",
+"body": "The coach trial is 7 days, and no card is needed to start or to use the app during those 7 days. After you sign up, Open the app is the next step. Payment is asked only when the trial ends, after a short grace period, from the existing pay screen. The reminder a few days before the end still arrives, and it no longer asks you to add a card early."
+},
+{
+"id": "signup-rows-12344",
+"date": "2026-12-04",
+"roles": [
+"admin"
+],
+"title": "Sign-up tracker stops counting repeats and test copies",
+"body": "The older sign-up tracker in the app now records a row only when it has a valid email address, taken from the form or from the signed-in account. It writes nothing from test or development copies (localhost, the GitHub Pages copies, /weightclass-test/ and /physique-fitness-tracker/), from devices with ?notrack=1, or from our own test-account logins. The same browser is recorded once per 30 minutes and the same email once per 24 hours. The invite-link join form now asks for an email address, checks it, shows \"Sending…\" while it sends and says \"You're already signed up\" instead of recording a repeat. Earlier rows are unchanged."
+},
+{
+"id": "visitors-human-12343",
+"date": "2026-12-03",
+"roles": [
+"admin"
+],
+"title": "Visitors panel tells people, bots and uncertain visits apart",
+"body": "Each visit is now judged on real evidence: the browser name, the automation flag, known crawler, link-preview and data-centre networks, and machine-like timing. A visit whose page ran in a visible browser and stayed a few seconds counts as a person even without a tap, shown as \"bounced\". Only visits with bot evidence go to \"bots ignored\". Visits without enough evidence either way are shown as a small \"uncertain\" count and are not in visits."
+},
+{
+"id": "visitors-bots-12342",
+"date": "2026-12-03",
+"roles": [
+"admin"
+],
+"title": "Visitors panel counts bots in one place only",
+"body": "Bots, link checkers, automated browsers, visits where nobody ever tapped, clicked, typed or scrolled, and our own test traffic are now counted only in \"bots ignored\". Visits, visitors, landing and sign-up page, intent, signed up, time on site, every breakdown and Latest visits count real people only, including past visits. \"No interaction\" now means pages real visitors opened without tapping or scrolling, so it is always part of visits."
+},
+{
+"id": "help-inbox-12341",
+"date": "2026-12-03",
+"roles": [
+"admin"
+],
+"title": "Help inbox shows the customer's message",
+"body": "The WeightClass Help inbox now previews the coach or client's own message, not the automatic acknowledgement. A reply you have already sent still appears as the latest text."
+},
+{
+"id": "help-signoff-12340",
+"date": "2026-12-03",
+"roles": [
+"coach",
+"client"
+],
+"title": "WeightClass Help replies now come from Piper",
+"body": {
+"coach": "Replies and acknowledgements in WeightClass Help are now signed \"Piper, Autoprod Manager\". Replies you have already received stay as they are. Nothing else changes.",
+"client": "Replies and acknowledgements in WeightClass Help are now signed \"Piper, Autoprod Manager\". Replies you have already received stay as they are."
+}
+},
+{
+"id": "global-pricing-12339",
+"date": "2026-12-03",
+"roles": [
+"coach",
+"client"
+],
+"title": "Prices shown in your local currency",
+"body": {
+"coach": "Plan prices on the website and in the app are now shown in your local currency. Checkout still confirms the exact amount before you pay. Terms and privacy wording match. Nothing you've already saved changes.",
+"client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "admin-social-12338",
+"date": "2026-12-02",
+"roles": [
+"admin"
+],
+"title": "Autoprod Admin: Social panel for every platform",
+"body": {
+"admin": "Autoprod Admin now shows followers, views, engagement and trial sign-ups (leads) for X, Instagram, Facebook, YouTube and Reddit, with a 7-day trend. Explanations and long breakdowns fold away so the numbers stay on screen. Internal only: never shown to coaches or clients."
+}
+},
+{
+"id": "login-smooth-12336",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Smoother log in",
+"body": {
+"coach": "Logging in, signing up and resetting your password no longer wait on the background spam check. If a check is ever needed you'll see a short message and a box to tick. Nothing you've saved changes.",
+"client": "Logging in and resetting your password are smoother. If a quick spam check is ever needed you'll see a short message. Nothing you've saved changes."
+}
+},
+{
+"id": "signup-protect-12335",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Extra protection against spam sign-ups",
+"body": {
+"coach": "Sign-up, log in and password reset now include an extra security check to block spam accounts. It runs quietly in the background and does not change how you use the app.",
+"client": "Log in and password reset now include an extra security check to block spam. It runs quietly in the background and does not change how you use the app."
+}
+},
+{
+"id": "global-12334",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Clearer prices and payments, wherever you are",
+"body": {
+"coach": "Plan prices on the website are now listed in Australian dollars, and checkout charges you in your local currency. Inside the app you see the exact amount you'll pay before checkout, and you can now switch plans from Manage billing. Payment options for your clients match where you are. Nothing you've already saved changes.",
+"client": "Payment wording now matches the options your coach has set up. Nothing changes in how you use the app."
+}
+},
+{
+"id": "locale-12333",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Dates and prices fit where you are",
+"body": {
+"coach": "Dates now follow your device's language and region, and visitors we can't place see Australian dollars. Nothing you've already saved changes.",
+"client": "Dates now follow your device's language and region."
+}
+},
+{
+"id": "legal-12332",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Updated terms and privacy wording",
+"body": {
+"coach": "We've updated a couple of lines in the Terms and Privacy pages so they speak to trainers and coaches everywhere. Nothing changes in how the app, payments or billing work.",
+"client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "copy-12331",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Clearer wording on payments and currency",
+"body": {
+"coach": "We've updated a few lines on the public website so they speak to trainers and coaches everywhere: prices show in your local currency, and clients can pay with local methods such as bank transfer and e-wallets. Nothing changes in how payments or billing work.",
+"client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "meta-12330",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Updated site description",
+"body": {
+"coach": "We've updated the public website description so it speaks to trainers and coaches everywhere. Nothing changes in how you use the app.",
+"client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "enforce-12329",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Sign-ups are better protected",
+"body": {
+"coach": "Every new sign-up now goes through the server-side check, and confirmation emails can go out faster at busy times. Nothing changes in how you sign in.",
+"client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "bizcard-12328",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Business accounts after the pilot",
+"body": {
+"coach": "Business and gym accounts can now choose how to pay from the Account page so their plan carries on after the free 30-day pilot. Nothing is charged during the pilot. Other plans are unchanged.",
+"client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "business-12327",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Business and gym sign-ups, and prices in your currency",
+"body": {
+"coach": "Gyms and businesses with several branches can now start a free 30-day pilot straight from the sign-up page and list their branches, which they can add to, edit or remove later from the Account page. Prices now follow your country. Existing plans and prices are unchanged.",
+"client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "surge-12326",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Smoother sign-ups at busy times",
+"body": {
+"coach": "Behind-the-scenes reliability improvements. When lots of people sign up at the same moment, new sign-ups now wait in a short queue and carry on automatically instead of showing an error. Nothing changes in how you use the app.",
+"client": "Behind-the-scenes reliability improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "admininsights-12325",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Behind-the-scenes improvements",
+"body": {
+"coach": "Behind-the-scenes improvements to our own reporting. Nothing changes in how you use the app.",
+"client": "Behind-the-scenes improvements. Nothing changes in how you use the app."
+}
+},
+{
+"id": "visitinsights-12324",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Privacy and reliability updates",
+"body": {
+"coach": "Behind-the-scenes updates. Our public website now also records, anonymously, how long visitors stay and which sections they look at, and ignores link-preview bots. Nothing changes in how you use the app.",
+"client": "Behind-the-scenes updates. Nothing changes in how you use the app."
+}
+},
+{
+"id": "visitstats-12323",
+"date": "2026-12-02",
+"roles": [
+"coach",
+"client"
+],
+"title": "Privacy and reliability updates",
+"body": {
+"coach": "Behind-the-scenes updates. Our public website now records anonymous visit statistics (page and approximate country only). Nothing changes in how you use the app.",
+"client": "Behind-the-scenes updates. Nothing changes in how you use the app."
+}
+},
+{
+"id": "companies-12322",
+"date": "2026-12-01",
+"roles": [
+"coach"
+],
+"title": "New Companies plan for multi-branch gyms",
+"body": {
+"coach": "A new Companies (multi-branch) plan is on the pricing page for gym groups. It is quoted from A$99 per branch per month, with volume discounts, a yearly invoice option and a 30-day pilot for one or two branches. Tap Contact us to send an enquiry — there is no card checkout for this plan."
+}
+},
+{
+"id": "security-12321",
+"date": "2026-12-01",
+"roles": [
+"coach",
+"client"
+],
+"title": "Security improvements",
+"body": {
+"coach": "Behind-the-scenes security improvements to help protect the app. Nothing changes in how you use it.",
+"client": "Behind-the-scenes security improvements to help protect the app. Nothing changes in how you use it."
+}
+},
+{
+"id": "intl-12320",
+"date": "2026-11-30",
+"roles": [
+"coach",
+"client"
+],
+"title": "Ready for clients in any country",
+"body": {
+"coach": "Client sign-up now picks up the client's country: phone numbers in international format, the right address fields, and lb and ft/in for US clients (still saved in kg and cm). Book me shows your packages in the currency you choose in Settings, with more currencies to pick from. Reminders, challenges and nudges follow each new client's own time zone. Clients who joined before this update keep their original time zone.",
+"client": "Sign-up now asks for your country, so your phone number, address and units fit where you live. Dates in the app follow your own time zone."
+}
+},
+{
+"id": "sync-help-tidy-12319",
+"date": "2026-11-30",
+"roles": [
+"coach"
+],
+"title": "Faster sign-in on a new device, safer Help",
+"body": {
+"coach": "Signing in on a new phone or browser no longer re-sends logs you already saved. Passwords or codes typed into WeightClass Help are now hidden for coaches too. The low-resolution photo note shows the photo's real size."
+}
+},
+{
+"id": "photos-lowres-note-all",
+"date": "2026-11-30",
+"roles": [
+"coach"
+],
+"title": "Low-res note on every older photo",
+"body": {
+"coach": "When you open an older low-resolution progress photo full size, the note explaining why it looks blurry now shows for every one of them, including photos re-shared from a client's phone after 27 Nov."
+}
+},
+{
+"id": "coach-help-chat",
+"date": "2026-11-30",
+"roles": [
+"coach",
+"client"
+],
+"title": "WeightClass Help for coaches",
+"body": {
+"coach": "You can now message WeightClass Help from your dashboard or the Chat screen — the same place you open client chats. Ask a how-to question or report an app problem and attach a screenshot if you can. Common questions are answered straight away; anything else is picked up by us and we’ll reply in that thread. Your Help chat is private to you. Client reports stay in their own Help threads, which you cannot see.",
+"client": "WeightClass Help in Chat is unchanged. Your reports still go to Autoprod, not to your coach’s client chat."
+}
+},
+{
+"id": "photos-lowres-label",
+"date": "2026-11-30",
+"roles": [
+"coach",
+"client"
+],
+"title": "Blurry older photos are now labelled",
+"body": {
+"coach": "Progress photos saved by older versions of the app (before 27 Nov) were stored small, so they look blurry when enlarged and can't be made sharper. They now show a Low-res label, and the photo screen tells you when to ask the client for a new one. New photos are saved at full quality. Chat photo previews are sharper too.",
+"client": "Photos saved by an older version of the app were stored at low quality, so they look blurry. If your latest photo is one of them, the Progress page now asks you to take a new one. New photos are saved at full quality."
+}
+},
+{
+"id": "neon-app-look",
+"date": "2026-11-30",
+"roles": [
+"coach",
+"client"
+],
+"title": "A more energised look",
+"body": {
+"coach": "The coach app has a darker, more energised look, with green streaks and a refreshed logo. Buttons, success ticks and error colours work the same way as before.",
+"client": "Your app has a darker, more energised look, with green streaks and a refreshed logo. Buttons, success ticks and error colours work the same way as before."
+}
+},
+{
+"id": "photos-2048",
+"date": "2026-11-30",
+"roles": [
+"coach",
+"client"
+],
+"title": "Sharper photos",
+"body": {
+"coach": "New progress photos and chat photos now upload at up to 2048 pixels on the long edge, the right way up, and open full size when you tap them. Small previews are sharper too. Photos uploaded before this update stay at their original lower size and can't be made sharper, so ask the client to upload them again if you need a clear copy. Photos stay between you and that client only.",
+"client": "New progress photos and chat photos now go to your coach at up to 2048 pixels, the right way up, so they look clear. Photos you sent before this update stay at their old size. Add them again if you want your coach to have a sharper copy. Your coach only, never other clients."
+}
+},
+{
+"id": "first-client-checklist",
+"date": "2026-11-30",
+"roles": [
+"coach"
+],
+"title": "Getting started checklist and trial reminders",
+"body": {
+"coach": "New coaches see a short checklist on the Dashboard: add your first client, send their app link, give them a program, log a first weigh-in and set up how clients pay you. Steps tick off by themselves and the list goes away when you are done (or tap Hide). In the last 3 days of a free trial you also get a reminder in the app and by email. Login and password emails now carry the WeightClass HQ logo."
+}
+},
+{
+"id": "trial-once",
+"date": "2026-11-29",
+"roles": [
+"coach"
+],
+"title": "One free trial",
+"body": {
+"coach": "The 7-day free trial is once per coach. If you cancel and subscribe again, you go straight to paid – there is no second trial."
+}
+},
+{
+"id": "unknown-client-name",
+"date": "2026-11-29",
+"roles": [
+"coach"
+],
+"title": "Clearer names",
+"body": {
+"coach": "Clients without a name now show as Unknown client, so the dashboard no longer leaves a blank. A couple of leftover “on this phone” lines were also updated."
+}
+},
+{
+"id": "data-syncs-copy",
+"date": "2026-11-29",
+"roles": [
+"coach",
+"client"
+],
+"title": "Your data syncs securely",
+"body": {
+"client": "A few lines of wording now say clearly that your data syncs securely to your account.",
+"coach": "The sidebar and Settings no longer say data stays only on this device. Your data syncs securely to your account."
+}
+},
+{
+"id": "tidy-up-v1239",
+"date": "2026-11-29",
+"roles": [
+"coach",
+"client"
+],
+"title": "Behind-the-scenes tidy-up",
+"body": {
+"client": "Behind-the-scenes tidy-up for speed and reliability.",
+"coach": "Behind-the-scenes tidy-up for speed and reliability."
+}
+},
+{
+"id": "help-privacy",
+"date": "2026-11-29",
+"roles": [
+"coach",
+"client"
+],
+"title": "Safer Help",
+"body": {
+"client": "WeightClass Help now reminds you never to type your password or login codes, and hides them if one slips in. Trial sign-up also says clearly that no card is needed.",
+"coach": "WeightClass Help now hides passwords and login codes if a client types one. Sign-up shows each plan's price and says no card is needed to start."
+}
+},
+{
+"id": "autoprod-ad-videos",
+"date": "2026-11-28",
+"roles": [
+"coach",
+"client"
+],
+"title": "New from Autoprod",
+"body": {
+"client": "New from Autoprod: see WeightClass HQ in 30 seconds.",
+"coach": "New from Autoprod: see WeightClass HQ in 30 seconds."
+},
+"video": [
+{
+"src": "media/ad1-phone.mp4",
+"poster": "media/ad1-phone.jpg",
+"caption": "New from Autoprod: see WeightClass HQ in 30 seconds"
+},
+{
+"src": "media/ad2-phone.mp4",
+"poster": "media/ad2-phone.jpg",
+"caption": "New from Autoprod: everything a coach needs, in one app"
+},
+{
+"src": "media/ad3-phone.mp4",
+"poster": "media/ad3-phone.jpg",
+"caption": "New from Autoprod: your client logs a set, you see it straight away"
+}
+]
+},
+{
+"id": "brand-kit-polish",
+"date": "2026-11-25",
+"roles": [
+"coach",
+"client"
+],
+"title": "Brand Kit polish",
+"body": {
+"coach": "The studio leaderboard now fills in after it loads, Brand Kit settings won’t overwrite a saved profile if the card was still blank, and a few booking, certification, and payment-receipt details are tidier — including Book me text that stays readable on a dark brand colour, and Mark paid refusing a zero amount.",
+"client": "Share cards, the review stars, and Pay your coach are a little easier to use on a phone. Bank transfer references can include letters, and a receipt stays on screen if sending it doesn’t go through."
+}
+},
+{
+"id": "coach-brand-kit-studio",
+"date": "2026-11-25",
+"roles": [
+"coach",
+"client"
+],
+"title": "Coach Brand Kit (Studio)",
+"body": {
+"coach": "Studio (and complimentary full-access accounts) can now publish a studio page that lists coaches under one gym brand, let clients add a home-screen app with your name and logo, run a studio leaderboard next to team challenges, and optionally hide “Powered by WeightClass”. Pro coaches see a locked preview and can unlock with Studio.",
+"client": "If your coach is on Studio, you may see a studio leaderboard of first names and last-7-days workouts, and if you add the app to your home screen it can use their studio name and logo. “Powered by WeightClass” stays unless they have chosen to hide it."
+}
+},
+{
+"id": "coach-brand-kit-pro",
+"date": "2026-11-25",
+"roles": [
+"coach",
+"client"
+],
+"title": "Coach Brand Kit (Pro)",
+"body": {
+"coach": "Pro and Studio (and complimentary full-access accounts) can now list packages and prices on the public profile, let a prospect Book me and join as a client (they pay you by bank transfer or e-wallet in the app), collect star reviews from real clients, send branded PB and weekly recap share cards, and set a custom welcome with onboarding questions. Growth coaches see a locked preview and can unlock with Pro. Starter and Growth share cards still use WeightClass branding.",
+"client": "If your coach is on Pro or Studio, you can leave a star review on their public profile (no name is shown) and share a PB or weekly recap card with their logo. New clients may see a custom welcome and a few extra sign-up questions. Book me on a public profile brings you into the app as their client, where Pay your coach still uses your coach's payment details — no money moves through Autoprod."
+}
+},
+{
+"id": "coach-brand-kit",
+"date": "2026-11-25",
+"roles": [
+"coach",
+"client"
+],
+"title": "Coach Brand Kit (Growth)",
+"body": {
+"coach": "Growth, Pro and Studio (and complimentary full-access accounts) can now publish a public coach profile, apply a logo and brand colour to the client app, and share a transformations wall after each client agrees. Starter coaches see a locked preview and can unlock with Growth. Autoprod Admin can add a verified-coach badge after certifications are uploaded.",
+"client": "If your coach has set a logo or brand colour, you'll see it in the app header and on the welcome screen. You can choose whether a before-and-after photo appears on their public profile — it's off until you agree, no name is shown, and you can turn it off any time."
+}
+},
+{
+"id": "pay-bank-transfer",
+"date": "2026-11-25",
+"roles": [
+"coach",
+"client"
+],
+"title": "Pay by bank transfer",
+"body": {
+"coach": "You can now add bank details in Settings. Clients see them on Pay your coach, upload a receipt, and you mark it paid as usual. No money moves through Autoprod.",
+"client": "If your coach has added bank details, they appear on Pay your coach. Upload a receipt after you transfer. No money moves through Autoprod."
+}
+},
+{
+"id": "pay-your-coach",
+"date": "2026-11-25",
+"roles": [
+"coach",
+"client"
+],
+"title": "Pay your coach",
+"body": {
+"coach": "Clients can now pay you in the app, then upload a receipt for you to mark paid or not received. Set your details and a default fee in Settings. Receipt photos stay private. No money moves through Autoprod.",
+"client": "Pay your coach has a clearer home in the app. Pay using your coach's details, upload a receipt, and you'll see when it's marked paid. No money moves through Autoprod."
+}
+},
+{
+"id": "statement-autoprod",
+"date": "2026-11-25",
+"roles": [
+"coach"
+],
+"title": "How the plan shows on your bank statement",
+"body": "Your WeightClass HQ plan charge appears on your bank statement as LINK.COM* AUTOPROD. You'll also see this note on Your plan."
+},
+{
+"id": "snap-meal-coach-self",
+"date": "2026-11-24",
+"roles": [
+"coach"
+],
+"title": "Log your own meals",
+"body": "On Home, tap My food to open your own food log. Snap meal is there next to Search food and Barcode, separate from your clients."
+},
+{
+"id": "sending-bar-sendable",
+"date": "2026-11-24",
+"roles": [
+"coach"
+],
+"title": "Sending bar only counts real items",
+"body": "The sending bar now only counts logs that can actually be sent to a client. Demo data no longer leaves it stuck on screen."
+},
+{
+"id": "snap-meal",
+"date": "2026-11-24",
+"roles": [
+"coach",
+"client"
+],
+"title": "Snap a meal photo",
+"body": {
+"coach": "You and your clients can now snap a photo of a meal and we'll estimate the foods and macros. Check the amounts, then save — it goes on the shared food log.",
+"client": "You can now snap a photo of your meal and we'll estimate the foods and macros. Check the amounts, then save — it goes on your food log for you and your coach."
+}
+},
+{
+"id": "rate-the-app",
+"date": "2026-11-24",
+"roles": [
+"coach",
+"client"
+],
+"title": "Rate the app",
+"body": "You'll find Rate the app in Settings. It's one to five stars and an optional note, and it only appears as a prompt on a calm open – never in the middle of a workout."
+},
+{
+"id": "exercise-names",
+"date": "2026-11-24",
+"roles": [
+"coach",
+"client"
+],
+"title": "Exercise names in Progress",
+"body": "Exercise names now stay on your past records in Progress, including ones that were typed in rather than picked from the list."
+},
+{
+"id": "weekly-reel",
+"date": "2026-11-23",
+"roles": [
+"coach",
+"client"
+],
+"title": "Weekly progress reel",
+"body": "On Progress, tap Make reel for a short recap of this week — sessions, weight change, PBs and up to two photos. It's made on your phone, so you can share or save it without uploading."
+},
+{
+"id": "voice-cues",
+"date": "2026-11-23",
+"roles": [
+"coach",
+"client"
+],
+"title": "Coach voice cues",
+"body": {
+"coach": "You can record a short voice cue (up to 30 seconds) on an exercise when you edit a client's routine. They'll hear it in their workout.",
+"client": "If your coach leaves a voice cue on an exercise, tap Coach cue in your workout to hear it."
+}
+},
+{
+"id": "plateau-alerts",
+"date": "2026-11-23",
+"roles": [
+"coach"
+],
+"title": "Plateau alerts",
+"body": "You'll get a card when a client's progress stalls, with a suggested tweak to try."
+},
+{
+"id": "team-challenges",
+"date": "2026-11-23",
+"roles": [
+"coach",
+"client"
+],
+"title": "Team challenges",
+"body": {
+"coach": "You can set up a steps, streak or workouts challenge between clients. Everyone sees the same live leaderboard.",
+"client": "If your coach starts a team challenge, you'll see the live leaderboard in your app."
+}
+},
+{
+"id": "load-light",
+"date": "2026-11-23",
+"roles": [
+"coach",
+"client"
+],
+"title": "Load-light and offline",
+"body": "The app keeps working on slow or patchy data. Anything you log while offline is sent when you're back, and you can turn Load-light on in Settings."
+},
+{
+"id": "coach-logs",
+"date": "2026-11-23",
+"roles": [
+"coach",
+"client"
+],
+"title": "From your coach",
+"body": {
+"coach": "When you log a workout, food or progress for a client, they now see it in their app, marked From your coach.",
+"client": "When your coach logs a workout, food or progress for you, it shows in your app as From your coach."
+}
+},
+{
+"id": "rewards-track",
+"date": "2026-11-23",
+"roles": [
+"client"
+],
+"title": "Today's track and rewards",
+"body": "Today's track moves as you tick off your daily goals, and you can earn rewards for staying consistent."
+},
+{
+"id": "realtime-chat",
+"date": "2026-11-23",
+"roles": [
+"coach",
+"client"
+],
+"title": "Chat, photos and voice notes",
+"body": "Chat now updates as messages arrive, and you can send photos and voice notes."
+},
+{
+"id": "send-feedback",
+"date": "2026-11-23",
+"roles": [
+"coach",
+"client"
+],
+"title": "Send feedback",
+"body": "There's a Send feedback button in the app if you need to report an issue, raise a concern or suggest an idea."
+},
+{
+"id": "photo-gallery",
+"date": "2026-11-23",
+"roles": [
+"client"
+],
+"title": "Progress photos from your gallery",
+"body": "When you add a progress photo, you can take a new one or upload one from your gallery."
+},
+{
+"id": "photo-auto-share-coach",
+"date": "2026-11-27",
+"roles": [
+"coach",
+"client"
+],
+"title": "Progress photos go to your coach",
+"body": {
+"coach": "When a client adds a new progress photo, it now appears on their Photos tab automatically. Older photos still on their phone stay private until they tap Share with coach.",
+"client": "New progress photos are shared with your coach automatically — your coach only, never other clients. Photos already on this phone stay private until you tap Share with coach."
+}
+},
+{
+"id": "sharper-progress-photos",
+"date": "2026-11-27",
+"roles": [
+"coach",
+"client"
+],
+"title": "Sharper progress photos",
+"body": {
+"coach": "New progress photos from the client app are sent in a sharper size (about 1600 pixels on the long edge) so they stay clear on a phone and on the Photos tab. Photos already on your dashboard stay as they are — ask the client to re-upload, or tap Share with coach, for a sharper copy. Other clients never see them.",
+"client": "New progress photos are sent to your coach in a sharper size — your coach only, never other clients. Photos you already shared stay as they are; add them again if you want a sharper copy on your coach’s dashboard."
+}
+},
+{
+"id": "weightclass-help-chat",
+"date": "2026-11-28",
+"roles": [
+"coach",
+"client"
+],
+"title": "Help in Chat",
+"body": {
+"client": "If something in the app isn’t working, open Chat and go to WeightClass Help. Describe the problem and attach a screenshot if you can. We’ll pick it up and get it fixed quickly. — Piper, Autoprod Manager",
+"coach": "Clients can report an app problem in WeightClass Help, pinned at the top of their Chat. Those reports go to Autoprod, not to your client Chat. Training messages are unchanged."
+}
+}
 ]
