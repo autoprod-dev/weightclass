@@ -1,5 +1,25 @@
 [
 {
+"id": "coach-device-sync-12398",
+"date": "2026-12-21",
+"roles": [
+"coach"
+],
+"title": "Your coach records follow you to every device",
+"body": "Sign in with the same coach account on another device, such as a laptop, and you see the same clients and their details: notes, measurements, sessions, workouts and payments. Changes made on one device appear on your other devices, and a client you delete or restore stays that way everywhere."
+},
+{
+"id": "learn-muscle-groups-12397",
+"date": "2026-12-20",
+"roles": [
+"coach",
+"solo",
+"client"
+],
+"title": "Learn before you lift",
+"body": "Before you start a workout that focuses on one muscle group, a short Learn step shows which muscle it trains, what that muscle does, the exercises in the workout, and a safety cue. You can turn it off for that muscle group."
+},
+{
 "id": "howto-posture-12396",
 "date": "2026-12-20",
 "roles": [
