@@ -1,5 +1,16 @@
 [
 {
+"id": "privacy-delete-account-12399",
+"date": "2026-12-21",
+"roles": [
+"coach",
+"client",
+"solo"
+],
+"title": "Privacy policy updated, and a page for deleting your account",
+"body": "The privacy policy now explains location use during recorded runs, walks and rides, and how to delete your account. A new Delete your account page explains how to ask by email and what is deleted."
+},
+{
 "id": "coach-device-sync-12398",
 "date": "2026-12-21",
 "roles": [
