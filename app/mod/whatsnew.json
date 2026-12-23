@@ -1,5 +1,16 @@
 [
   {
+    "id": "android-alpha-123104",
+    "date": "2026-12-24",
+    "roles": [
+      "coach",
+      "solo",
+      "client"
+    ],
+    "title": "Android Early Access banner inside the app",
+    "body": "Existing WeightClass HQ coaches, solo members and clients can now join Android Early Access directly from the app banner, submit a Gmail address for the tester list, and install the Google Play app using their existing login with full automatic sync."
+  },
+  {
     "id": "testimonials-123103",
     "date": "2026-12-24",
     "roles": [
@@ -30,7 +41,7 @@
       "client"
     ],
     "title": "Learn tab for every muscle group",
-    "body": "Library now includes a Learn tab covering all 12 muscle groups anytime \u2014 with front and back primary and secondary muscle maps, how to feel each muscle, common mistakes, safety cues, and live animated form demos for 50+ core exercises."
+    "body": "Library now includes a Learn tab covering all 12 muscle groups anytime — with front and back primary and secondary muscle maps, how to feel each muscle, common mistakes, safety cues, and live animated form demos for 50+ core exercises."
   },
   {
     "id": "privacy-delete-account-12399",
@@ -164,7 +175,7 @@
       "coach"
     ],
     "title": "Hybrid Race, plus routes, segments, heatmaps and live location",
-    "body": "Two big additions. Hybrid Race (in Progress) lets you simulate the run-and-station fitness race format: 8 \u00d7 1 km runs, each followed by a station (ski erg, sled push, sled pull, burpee broad jumps, row, farmers carry, sandbag lunges, wall balls), as a full, half, quarter or custom race. A big timer guides you through every run, station and transition, with splits, a goal pace and how far ahead or behind you are. Run outside with GPS or on a treadmill, and pick your division (Open, Pro, Doubles or Relay; women, men or mixed) to see the weights in kg and lb. You also get station PBs, run pace under fatigue (first run vs last), a predicted finish and your history. Three training plans (beginner 8 weeks, intermediate 10, advanced 12) are in the Workout library, so coaches can assign them and see their clients' splits and plan adherence in the Cardio tab. Leaderboards are optional and off until you turn them on. Four new exercises (burpee broad jump, sandbag lunge, run, treadmill run) come with How to guides and the camera form check. Running also got an upgrade. Tap Routes on the Runs tab to get a loop or out-and-back of the distance you choose, starting where you are, anywhere in the world, then follow it on the map with an alert if you go off route. Make segments from any run and every run that covers one gets a time, PRs and a leaderboard (Everyone or just your coach's team; you choose whether to appear, and your privacy zone is never shared). See all your routes on a personal heatmap. Turn on Share my live location before a run to send a link that shows where you are until you finish, and your coach can watch too. The screen now stays on while you record where your phone allows it, and if GPS pauses (for example because the screen locked) the run says so honestly instead of guessing. You can also install WeightClass on your home screen in a few taps for a full-screen app."
+    "body": "Two big additions. Hybrid Race (in Progress) lets you simulate the run-and-station fitness race format: 8 × 1 km runs, each followed by a station (ski erg, sled push, sled pull, burpee broad jumps, row, farmers carry, sandbag lunges, wall balls), as a full, half, quarter or custom race. A big timer guides you through every run, station and transition, with splits, a goal pace and how far ahead or behind you are. Run outside with GPS or on a treadmill, and pick your division (Open, Pro, Doubles or Relay; women, men or mixed) to see the weights in kg and lb. You also get station PBs, run pace under fatigue (first run vs last), a predicted finish and your history. Three training plans (beginner 8 weeks, intermediate 10, advanced 12) are in the Workout library, so coaches can assign them and see their clients' splits and plan adherence in the Cardio tab. Leaderboards are optional and off until you turn them on. Four new exercises (burpee broad jump, sandbag lunge, run, treadmill run) come with How to guides and the camera form check. Running also got an upgrade. Tap Routes on the Runs tab to get a loop or out-and-back of the distance you choose, starting where you are, anywhere in the world, then follow it on the map with an alert if you go off route. Make segments from any run and every run that covers one gets a time, PRs and a leaderboard (Everyone or just your coach's team; you choose whether to appear, and your privacy zone is never shared). See all your routes on a personal heatmap. Turn on Share my live location before a run to send a link that shows where you are until you finish, and your coach can watch too. The screen now stays on while you record where your phone allows it, and if GPS pauses (for example because the screen locked) the run says so honestly instead of guessing. You can also install WeightClass on your home screen in a few taps for a full-screen app."
   },
   {
     "id": "form-every-12390",
@@ -206,7 +217,7 @@
       "solo"
     ],
     "title": "Motivation nudges",
-    "body": "Training solo? WeightClass HQ now cheers you on: a friendly nudge if you miss your usual training days, a high-five for wins like a new PB, weeks in a row or a running milestone (with a card you can share), and a short Sunday recap with next week's goal. At most 3 a week, timed to when you usually train and never in your quiet hours. Change or switch them off in Settings \u203a Motivation nudges."
+    "body": "Training solo? WeightClass HQ now cheers you on: a friendly nudge if you miss your usual training days, a high-five for wins like a new PB, weeks in a row or a running milestone (with a card you can share), and a short Sunday recap with next week's goal. At most 3 a week, timed to when you usually train and never in your quiet hours. Change or switch them off in Settings › Motivation nudges."
   },
   {
     "id": "form-check-12384",
@@ -443,7 +454,7 @@
       "solo"
     ],
     "title": "Help is now a tab in your app",
-    "body": "Training solo? Tap Help at the bottom of the screen to message WeightClass Help about anything in the app that isn\u2019t working, with a screenshot if you like. It\u2019s just you and WeightClass Help, with no coach chat."
+    "body": "Training solo? Tap Help at the bottom of the screen to message WeightClass Help about anything in the app that isn’t working, with a screenshot if you like. It’s just you and WeightClass Help, with no coach chat."
   },
   {
     "id": "ranks-12357",
@@ -454,7 +465,7 @@
       "coach"
     ],
     "title": "Leaderboards in the Feed: Ranks and Live",
-    "body": "Open Feed, then Ranks, to see 8 boards (most active, weekly streak, total workouts, PBs, volume, habits, consistency and strength vs bodyweight) worldwide, in your country and among your connections. Live shows progress from people who chose to share it. You\u2019re not on any board until you turn it on, Strength is a separate choice, and you can turn either off any time. Your rank counts only people who joined that board.",
+    "body": "Open Feed, then Ranks, to see 8 boards (most active, weekly streak, total workouts, PBs, volume, habits, consistency and strength vs bodyweight) worldwide, in your country and among your connections. Live shows progress from people who chose to share it. You’re not on any board until you turn it on, Strength is a separate choice, and you can turn either off any time. Your rank counts only people who joined that board.",
     "needs": "lb"
   },
   {
@@ -464,7 +475,7 @@
       "coach"
     ],
     "title": "My training: your own workouts, food and Feed",
-    "body": "The My food card on Home is now My training. Log your own workouts and meals and use your own Feed, all kept separate from your clients. Tap \u2190 Coach app to come back."
+    "body": "The My food card on Home is now My training. Log your own workouts and meals and use your own Feed, all kept separate from your clients. Tap ← Coach app to come back."
   },
   {
     "id": "help-start-12354",
@@ -475,7 +486,7 @@
       "solo"
     ],
     "title": "A message from WeightClass Help, in your Help chat",
-    "body": "If WeightClass Help writes to you \u2014 an update, a reminder, or a follow-up \u2014 it appears in your existing Help chat, even if you have not written in first. The Chat tab and the Help entry show an unread badge until you open it. Your own Help questions stay in that same conversation."
+    "body": "If WeightClass Help writes to you — an update, a reminder, or a follow-up — it appears in your existing Help chat, even if you have not written in first. The Chat tab and the Help entry show an unread badge until you open it. Your own Help questions stay in that same conversation."
   },
   {
     "id": "quiet-12353",
@@ -533,7 +544,7 @@
       "solo"
     ],
     "title": "A friendlier note when your free trial ends",
-    "body": "When your free trial ends, the note at the top of the app and on the Account page now says \"Enjoying WeightClass HQ? \ud83d\udcaa Pick a plan to keep going. Your clients and progress stay just as they are.\" with a \"Choose my plan\" button and, in smaller text, how long your access stays open, in your own time zone. The payment-methods question on the website FAQ and the Brand Kit upgrade buttons in Settings are hidden during the free trial and shown again after it ends."
+    "body": "When your free trial ends, the note at the top of the app and on the Account page now says \"Enjoying WeightClass HQ? 💪 Pick a plan to keep going. Your clients and progress stay just as they are.\" with a \"Choose my plan\" button and, in smaller text, how long your access stays open, in your own time zone. The payment-methods question on the website FAQ and the Brand Kit upgrade buttons in Settings are hidden during the free trial and shown again after it ends."
   },
   {
     "id": "trial-tier-tz-12347",
@@ -569,7 +580,7 @@
       "admin"
     ],
     "title": "Sign-up tracker stops counting repeats and test copies",
-    "body": "The older sign-up tracker in the app now records a row only when it has a valid email address, taken from the form or from the signed-in account. It writes nothing from test or development copies (localhost, the GitHub Pages copies, /weightclass-test/ and /physique-fitness-tracker/), from devices with ?notrack=1, or from our own test-account logins. The same browser is recorded once per 30 minutes and the same email once per 24 hours. The invite-link join form now asks for an email address, checks it, shows \"Sending\u2026\" while it sends and says \"You're already signed up\" instead of recording a repeat. Earlier rows are unchanged."
+    "body": "The older sign-up tracker in the app now records a row only when it has a valid email address, taken from the form or from the signed-in account. It writes nothing from test or development copies (localhost, the GitHub Pages copies, /weightclass-test/ and /physique-fitness-tracker/), from devices with ?notrack=1, or from our own test-account logins. The same browser is recorded once per 30 minutes and the same email once per 24 hours. The invite-link join form now asks for an email address, checks it, shows \"Sending…\" while it sends and says \"You're already signed up\" instead of recording a repeat. Earlier rows are unchanged."
   },
   {
     "id": "visitors-human-12343",
@@ -825,7 +836,7 @@
     ],
     "title": "New Companies plan for multi-branch gyms",
     "body": {
-      "coach": "A new Companies (multi-branch) plan is on the pricing page for gym groups. It is quoted from A$99 per branch per month, with volume discounts, a yearly invoice option and a 30-day pilot for one or two branches. Tap Contact us to send an enquiry \u2014 there is no card checkout for this plan."
+      "coach": "A new Companies (multi-branch) plan is on the pricing page for gym groups. It is quoted from A$99 per branch per month, with volume discounts, a yearly invoice option and a 30-day pilot for one or two branches. Tap Contact us to send an enquiry — there is no card checkout for this plan."
     }
   },
   {
@@ -885,8 +896,8 @@
     ],
     "title": "WeightClass Help for coaches",
     "body": {
-      "coach": "You can now message WeightClass Help from your dashboard or the Chat screen \u2014 the same place you open client chats. Ask a how-to question or report an app problem and attach a screenshot if you can. Common questions are answered straight away; anything else is picked up by us and we\u2019ll reply in that thread. Your Help chat is private to you. Client reports stay in their own Help threads, which you cannot see.",
-      "client": "WeightClass Help in Chat is unchanged. Your reports still go to Autoprod, not to your coach\u2019s client chat."
+      "coach": "You can now message WeightClass Help from your dashboard or the Chat screen — the same place you open client chats. Ask a how-to question or report an app problem and attach a screenshot if you can. Common questions are answered straight away; anything else is picked up by us and we’ll reply in that thread. Your Help chat is private to you. Client reports stay in their own Help threads, which you cannot see.",
+      "client": "WeightClass Help in Chat is unchanged. Your reports still go to Autoprod, not to your coach’s client chat."
     }
   },
   {
@@ -947,7 +958,7 @@
     ],
     "title": "One free trial",
     "body": {
-      "coach": "The 7-day free trial is once per coach. If you cancel and subscribe again, you go straight to paid \u2013 there is no second trial."
+      "coach": "The 7-day free trial is once per coach. If you cancel and subscribe again, you go straight to paid – there is no second trial."
     }
   },
   {
@@ -958,7 +969,7 @@
     ],
     "title": "Clearer names",
     "body": {
-      "coach": "Clients without a name now show as Unknown client, so the dashboard no longer leaves a blank. A couple of leftover \u201con this phone\u201d lines were also updated."
+      "coach": "Clients without a name now show as Unknown client, so the dashboard no longer leaves a blank. A couple of leftover “on this phone” lines were also updated."
     }
   },
   {
@@ -1039,8 +1050,8 @@
     ],
     "title": "Brand Kit polish",
     "body": {
-      "coach": "The studio leaderboard now fills in after it loads, Brand Kit settings won\u2019t overwrite a saved profile if the card was still blank, and a few booking, certification, and payment-receipt details are tidier \u2014 including Book me text that stays readable on a dark brand colour, and Mark paid refusing a zero amount.",
-      "client": "Share cards, the review stars, and Pay your coach are a little easier to use on a phone. Bank transfer references can include letters, and a receipt stays on screen if sending it doesn\u2019t go through."
+      "coach": "The studio leaderboard now fills in after it loads, Brand Kit settings won’t overwrite a saved profile if the card was still blank, and a few booking, certification, and payment-receipt details are tidier — including Book me text that stays readable on a dark brand colour, and Mark paid refusing a zero amount.",
+      "client": "Share cards, the review stars, and Pay your coach are a little easier to use on a phone. Bank transfer references can include letters, and a receipt stays on screen if sending it doesn’t go through."
     }
   },
   {
@@ -1052,8 +1063,8 @@
     ],
     "title": "Coach Brand Kit (Studio)",
     "body": {
-      "coach": "Studio (and complimentary full-access accounts) can now publish a studio page that lists coaches under one gym brand, let clients add a home-screen app with your name and logo, run a studio leaderboard next to team challenges, and optionally hide \u201cPowered by WeightClass\u201d. Pro coaches see a locked preview and can unlock with Studio.",
-      "client": "If your coach is on Studio, you may see a studio leaderboard of first names and last-7-days workouts, and if you add the app to your home screen it can use their studio name and logo. \u201cPowered by WeightClass\u201d stays unless they have chosen to hide it."
+      "coach": "Studio (and complimentary full-access accounts) can now publish a studio page that lists coaches under one gym brand, let clients add a home-screen app with your name and logo, run a studio leaderboard next to team challenges, and optionally hide “Powered by WeightClass”. Pro coaches see a locked preview and can unlock with Studio.",
+      "client": "If your coach is on Studio, you may see a studio leaderboard of first names and last-7-days workouts, and if you add the app to your home screen it can use their studio name and logo. “Powered by WeightClass” stays unless they have chosen to hide it."
     }
   },
   {
@@ -1066,7 +1077,7 @@
     "title": "Coach Brand Kit (Pro)",
     "body": {
       "coach": "Pro and Studio (and complimentary full-access accounts) can now list packages and prices on the public profile, let a prospect Book me and join as a client (they pay you by bank transfer or e-wallet in the app), collect star reviews from real clients, send branded PB and weekly recap share cards, and set a custom welcome with onboarding questions. Growth coaches see a locked preview and can unlock with Pro. Starter and Growth share cards still use WeightClass branding.",
-      "client": "If your coach is on Pro or Studio, you can leave a star review on their public profile (no name is shown) and share a PB or weekly recap card with their logo. New clients may see a custom welcome and a few extra sign-up questions. Book me on a public profile brings you into the app as their client, where Pay your coach still uses your coach's payment details \u2014 no money moves through Autoprod."
+      "client": "If your coach is on Pro or Studio, you can leave a star review on their public profile (no name is shown) and share a PB or weekly recap card with their logo. New clients may see a custom welcome and a few extra sign-up questions. Book me on a public profile brings you into the app as their client, where Pay your coach still uses your coach's payment details — no money moves through Autoprod."
     }
   },
   {
@@ -1079,7 +1090,7 @@
     "title": "Coach Brand Kit (Growth)",
     "body": {
       "coach": "Growth, Pro and Studio (and complimentary full-access accounts) can now publish a public coach profile, apply a logo and brand colour to the client app, and share a transformations wall after each client agrees. Starter coaches see a locked preview and can unlock with Growth. Autoprod Admin can add a verified-coach badge after certifications are uploaded.",
-      "client": "If your coach has set a logo or brand colour, you'll see it in the app header and on the welcome screen. You can choose whether a before-and-after photo appears on their public profile \u2014 it's off until you agree, no name is shown, and you can turn it off any time."
+      "client": "If your coach has set a logo or brand colour, you'll see it in the app header and on the welcome screen. You can choose whether a before-and-after photo appears on their public profile — it's off until you agree, no name is shown, and you can turn it off any time."
     }
   },
   {
@@ -1144,8 +1155,8 @@
     ],
     "title": "Snap a meal photo",
     "body": {
-      "coach": "You and your clients can now snap a photo of a meal and we'll estimate the foods and macros. Check the amounts, then save \u2014 it goes on the shared food log.",
-      "client": "You can now snap a photo of your meal and we'll estimate the foods and macros. Check the amounts, then save \u2014 it goes on your food log for you and your coach."
+      "coach": "You and your clients can now snap a photo of a meal and we'll estimate the foods and macros. Check the amounts, then save — it goes on the shared food log.",
+      "client": "You can now snap a photo of your meal and we'll estimate the foods and macros. Check the amounts, then save — it goes on your food log for you and your coach."
     }
   },
   {
@@ -1156,7 +1167,7 @@
       "client"
     ],
     "title": "Rate the app",
-    "body": "You'll find Rate the app in Settings. It's one to five stars and an optional note, and it only appears as a prompt on a calm open \u2013 never in the middle of a workout."
+    "body": "You'll find Rate the app in Settings. It's one to five stars and an optional note, and it only appears as a prompt on a calm open – never in the middle of a workout."
   },
   {
     "id": "exercise-names",
@@ -1176,7 +1187,7 @@
       "client"
     ],
     "title": "Weekly progress reel",
-    "body": "On Progress, tap Make reel for a short recap of this week \u2014 sessions, weight change, PBs and up to two photos. It's made on your phone, so you can share or save it without uploading."
+    "body": "On Progress, tap Make reel for a short recap of this week — sessions, weight change, PBs and up to two photos. It's made on your phone, so you can share or save it without uploading."
   },
   {
     "id": "voice-cues",
@@ -1284,7 +1295,7 @@
     "title": "Progress photos go to your coach",
     "body": {
       "coach": "When a client adds a new progress photo, it now appears on their Photos tab automatically. Older photos still on their phone stay private until they tap Share with coach.",
-      "client": "New progress photos are shared with your coach automatically \u2014 your coach only, never other clients. Photos already on this phone stay private until you tap Share with coach."
+      "client": "New progress photos are shared with your coach automatically — your coach only, never other clients. Photos already on this phone stay private until you tap Share with coach."
     }
   },
   {
@@ -1296,8 +1307,8 @@
     ],
     "title": "Sharper progress photos",
     "body": {
-      "coach": "New progress photos from the client app are sent in a sharper size (about 1600 pixels on the long edge) so they stay clear on a phone and on the Photos tab. Photos already on your dashboard stay as they are \u2014 ask the client to re-upload, or tap Share with coach, for a sharper copy. Other clients never see them.",
-      "client": "New progress photos are sent to your coach in a sharper size \u2014 your coach only, never other clients. Photos you already shared stay as they are; add them again if you want a sharper copy on your coach\u2019s dashboard."
+      "coach": "New progress photos from the client app are sent in a sharper size (about 1600 pixels on the long edge) so they stay clear on a phone and on the Photos tab. Photos already on your dashboard stay as they are — ask the client to re-upload, or tap Share with coach, for a sharper copy. Other clients never see them.",
+      "client": "New progress photos are sent to your coach in a sharper size — your coach only, never other clients. Photos you already shared stay as they are; add them again if you want a sharper copy on your coach’s dashboard."
     }
   },
   {
@@ -1309,7 +1320,7 @@
     ],
     "title": "Help in Chat",
     "body": {
-      "client": "If something in the app isn\u2019t working, open Chat and go to WeightClass Help. Describe the problem and attach a screenshot if you can. We\u2019ll pick it up and get it fixed quickly. \u2014 Piper, Autoprod Manager",
+      "client": "If something in the app isn’t working, open Chat and go to WeightClass Help. Describe the problem and attach a screenshot if you can. We’ll pick it up and get it fixed quickly. — Piper, Autoprod Manager",
       "coach": "Clients can report an app problem in WeightClass Help, pinned at the top of their Chat. Those reports go to Autoprod, not to your client Chat. Training messages are unchanged."
     }
   }
