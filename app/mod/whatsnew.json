@@ -1,5 +1,16 @@
 [
 {
+"id": "landing-tweaks-123102",
+"date": "2026-12-24",
+"roles": [
+"coach",
+"solo",
+"client"
+],
+"title": "Cleaner landing page with Run Plus & Hybrid Race overview",
+"body": "The WeightClass HQ homepage now includes quick section links in the header, a dedicated Run Plus and Hybrid Race section, clearer FAQs, improved mobile tap targets, and a sticky mobile trial bar."
+},
+{
 "id": "learn-hub-123101",
 "date": "2026-12-23",
 "roles": [
