@@ -1,5 +1,16 @@
 [
   {
+    "id": "share-card-polish-123110",
+    "date": "2026-12-26",
+    "roles": [
+      "solo",
+      "client",
+      "coach"
+    ],
+    "title": "Shareable record & rank-up cards",
+    "body": "Hit a new record in the workout player or rank up a muscle group and you can now save or share a clean image card. Cards stay private by default — your name and bodyweight are only shown if you switch them on. This release also polishes light-mode contrast and touch targets across Floor Mode, Ranks and the weekly summary."
+  },
+  {
     "id": "weekly-summary-123109",
     "date": "2026-12-26",
     "roles": [
