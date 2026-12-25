@@ -1,5 +1,16 @@
 [
   {
+    "id": "weekly-summary-123109",
+    "date": "2026-12-26",
+    "roles": [
+      "coach",
+      "solo",
+      "client"
+    ],
+    "title": "Weekly effort & fuel summary in Progress",
+    "body": "See your last 7 days of training (sessions, total volume lifted in kg or lb, sets, runs and Hybrid Race sessions) side by side with your average daily calories and macros across logged days, week-over-week trends, and a plain-English insight. Coaches see the same summary on every client's Progress tab."
+  },
+  {
     "id": "home-exercises-123108",
     "date": "2026-12-25",
     "roles": [
