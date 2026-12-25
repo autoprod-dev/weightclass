@@ -1,5 +1,16 @@
 [
   {
+    "id": "muscle-ranks-123107",
+    "date": "2026-12-25",
+    "roles": [
+      "coach",
+      "solo",
+      "client"
+    ],
+    "title": "Muscle & Lift Ranks across all 12 muscle groups",
+    "body": "See your bodyweight-relative strength tier (Bronze through Elite) for every muscle group right inside Progress, tap any muscle to inspect individual lift ranks and lagging areas, and jump straight to the matching Learn Hub guide. Coaches can view each client's ranks on their Progress tab too."
+  },
+  {
     "id": "floor-mode-123106",
     "date": "2026-12-25",
     "roles": [
