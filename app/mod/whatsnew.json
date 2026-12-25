@@ -1,5 +1,16 @@
 [
   {
+    "id": "home-exercises-123108",
+    "date": "2026-12-25",
+    "roles": [
+      "coach",
+      "solo",
+      "client"
+    ],
+    "title": "56 new home & bodyweight exercises",
+    "body": "The built-in exercise library now includes 248 exercises, adding 56 popular no-equipment and resistance-band home movements with step-by-step form guides, animated demos, Muscle & Lift Ranks support, and a new Home / No equipment filter."
+  },
+  {
     "id": "muscle-ranks-123107",
     "date": "2026-12-25",
     "roles": [
