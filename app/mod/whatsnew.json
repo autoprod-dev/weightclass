@@ -1,5 +1,16 @@
 [
   {
+    "id": "floor-mode-123106",
+    "date": "2026-12-25",
+    "roles": [
+      "coach",
+      "solo",
+      "client"
+    ],
+    "title": "Floor Mode in the workout player",
+    "body": "Switch on Floor Mode inside any workout for high-contrast giant numbers you can read from the gym floor, a colour-coded barbell plate stack, live personal best cues from your history, an optional effort colour glow, a circular rest timer, and one-tap Drop, Stay or Go up next-set suggestions."
+  },
+  {
     "id": "android-alpha-123104",
     "date": "2026-12-24",
     "roles": [
