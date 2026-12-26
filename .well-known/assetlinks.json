@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "au.com.weightclassonline.app",
+      "sha256_cert_fingerprints": [
+        "34:A0:AC:D6:F4:5F:BF:83:E8:A8:13:CF:BA:83:81:FC:73:0A:12:93:60:9A:CC:3D:56:18:91:95:C9:5D:77:EB",
+        "37:0C:24:64:16:1D:C7:DE:69:B1:86:A0:CB:1C:D4:17:9F:EC:C8:9E:6F:EF:1C:5C:45:0D:F2:97:22:E0:9C:D2",
+        "71:46:1E:F4:9A:46:97:F9:60:E6:73:CA:23:AD:0B:E6:F8:88:D4:D9:CA:8E:CD:3A:A8:D5:98:F7:25:1C:07:9F",
+        "59:77:66:34:21:72:28:F5:37:85:72:41:A7:66:CD:80:17:7E:56:31:AB:5F:55:E5:6B:25:1C:49:42:6D:DC:EF"
+      ]
+    }
+  }
+]
