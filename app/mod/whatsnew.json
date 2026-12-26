@@ -1,5 +1,16 @@
 [
   {
+    "id": "perf-cache-speed-123111",
+    "date": "2026-12-26",
+    "roles": [
+      "coach",
+      "solo",
+      "client"
+    ],
+    "title": "Faster loads, smoother repeat visits & cleaner sync",
+    "body": "WeightClass HQ now splits the shared app code into a versioned cacheable bundle, defers heavy secondary modules until needed, trims background pre-caching and deduplicates startup server calls — cutting repeat page transfers dramatically and making mobile loads faster and smoother."
+  },
+  {
     "id": "share-card-polish-123110",
     "date": "2026-12-26",
     "roles": [
