@@ -1,5 +1,16 @@
 [
   {
+    "id": "geo-worker-auth-123112",
+    "date": "2026-12-26",
+    "roles": [
+      "coach",
+      "solo",
+      "client"
+    ],
+    "title": "Faster local currency detection & cleaner email-link security",
+    "body": "Local currency detection on pricing and sign-up pages now runs on our own edge lookup instead of a third-party service, so local prices appear faster and more reliably. Email confirmation and password-reset resends now use the same built-in security check as login and sign-up."
+  },
+  {
     "id": "perf-cache-speed-123111",
     "date": "2026-12-26",
     "roles": [
