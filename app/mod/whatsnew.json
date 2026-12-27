@@ -1,5 +1,15 @@
 [
   {
+    "id": "client-declutter-123115",
+    "date": "2026-12-27",
+    "title": "A calmer, simpler client app",
+    "body": "The client and Solo app now has four clear tabs: Today, Train, Food and Progress. Library, Feed, Chat or Help, and My logs are in the Menu at the top. Today opens with one \"Start today's workout\" card, and empty stats stay hidden until you log your first session.",
+    "roles": [
+      "solo",
+      "client"
+    ]
+  },
+  {
     "id": "real-visitors-leads-123114",
     "date": "2026-12-27",
     "roles": [
