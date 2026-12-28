@@ -1,5 +1,16 @@
 [
   {
+    "id": "all-progress-photos-123116",
+    "date": "2026-12-28",
+    "title": "See every progress photo",
+    "body": "Progress photos now shows all your photos in a gallery, newest first. Tap any photo to open it full screen and swipe or use the arrows to look back through every photo since you started. On the Before & After slider you can pick any two dates to compare.",
+    "roles": [
+      "solo",
+      "client",
+      "coach"
+    ]
+  },
+  {
     "id": "client-declutter-123115",
     "date": "2026-12-27",
     "title": "A calmer, simpler client app",
