@@ -1,5 +1,16 @@
 [
   {
+    "id": "calm-layout-123120",
+    "date": "2026-12-29",
+    "title": "A cleaner, calmer layout",
+    "body": "Client, Solo and Coach views now have a cleaner, calmer layout, with more space and less clutter so the important things stand out.",
+    "roles": [
+      "solo",
+      "client",
+      "coach"
+    ]
+  },
+  {
     "id": "exercise-3d-clips-123119",
     "date": "2026-12-29",
     "title": "3D exercise demonstrations",
