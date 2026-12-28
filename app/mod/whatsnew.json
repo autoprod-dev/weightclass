@@ -1,5 +1,16 @@
 [
   {
+    "id": "workout-studio-123117",
+    "date": "2026-12-29",
+    "title": "A clearer way to train and coach",
+    "body": "The exercise library now leads with gym staples, with a visual picker and How-To sheet. Program builders show a Training Balance panel. Logging a session keeps duration, volume and completed sets in view, then finishes with a save sheet and WeightClass HQ recap cards. New progress photos open in Crop & Adjust before they are saved. Coaches get a cleaner single-client workspace.",
+    "roles": [
+      "solo",
+      "client",
+      "coach"
+    ]
+  },
+  {
     "id": "all-progress-photos-123116",
     "date": "2026-12-28",
     "title": "See every progress photo",
