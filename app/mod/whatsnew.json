@@ -1,5 +1,16 @@
 [
   {
+    "id": "form-check-polish-123134",
+    "date": "2027-01-01",
+    "title": "Smoother, more accurate AI Form Check",
+    "body": "AI Form Check now counts lunges and curls more reliably, keeps all buttons in view in landscape on phones, frees camera and model memory on exit, works offline once cached, and shows clearer safety cues and partial-check notes on machines.",
+    "roles": [
+      "solo",
+      "client",
+      "coach"
+    ]
+  },
+  {
     "id": "food-hub-123133",
     "date": "2027-01-01",
     "title": "Food tab brings everything food together",
