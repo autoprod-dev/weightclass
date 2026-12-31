@@ -1,5 +1,16 @@
 [
   {
+    "id": "food-hub-123133",
+    "date": "2027-01-01",
+    "title": "Food tab brings everything food together",
+    "body": "Coaches: the Food tab now has Today, Targets, Meal plans and Meals (the meal database), with one card per client showing calories and macros. Clients and Solo: the Food tab shows today's meal plan and a Progress section with weekly averages, logging streak and weight trend. Solo can set its own calorie and macro targets.",
+    "roles": [
+      "solo",
+      "client",
+      "coach"
+    ]
+  },
+  {
     "id": "clearer-guides-123131",
     "date": "2026-12-31",
     "title": "Clearer exercise instructions and phone layout",
