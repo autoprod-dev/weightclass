@@ -1,5 +1,16 @@
 [
   {
+    "id": "clearer-guides-123131",
+    "date": "2026-12-31",
+    "title": "Clearer exercise instructions and phone layout",
+    "body": "Every built-in exercise now has instructions written for that movement. Exercise videos held back for review also stay hidden in thumbnails and Form Check. Money amounts and page titles are easier to read on phones.",
+    "roles": [
+      "solo",
+      "client",
+      "coach"
+    ]
+  },
+  {
     "id": "safer-routines-123129",
     "date": "2026-12-31",
     "title": "Safer starter and ready-made workouts",
