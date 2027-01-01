@@ -1,5 +1,16 @@
 [
   {
+    "id": "android-push-123138",
+    "date": "2027-01-01",
+    "title": "Notifications in the Android app",
+    "body": "Update the WeightClass HQ Android app, then go to Settings › Phone notifications to turn on notifications and choose which ones you get.",
+    "roles": [
+      "solo",
+      "client",
+      "coach"
+    ]
+  },
+  {
     "id": "devices-getapp-123137",
     "date": "2027-01-01",
     "title": "Connect a device, and get the app",
