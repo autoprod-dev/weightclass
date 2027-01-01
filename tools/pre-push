@@ -1,0 +1,58 @@
+#!/usr/bin/env bash
+# pre-push gate for WeightClass HQ (added v1.23.146).
+# Any push to main, from any deploy script or routine, must pass the frame-by-frame flicker gate
+# and keep the v1.23.146 fixes. Backup branches are not gated.
+set -u
+LIVE=/home/box/prototypes/weightclass-live
+gate_main=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$remote_ref" = "refs/heads/main" ] || continue
+  case "$local_sha" in
+    0000000000000000000000000000000000000000) echo "PRE-PUSH: refusing to delete main"; exit 1 ;;
+  esac
+  gate_main=1
+  head_sha=$(git -C "$LIVE" rev-parse HEAD)
+  if [ "$local_sha" != "$head_sha" ]; then
+    echo "PRE-PUSH: BLOCKED - pushed commit $local_sha is not the checked-out HEAD $head_sha"
+    exit 1
+  fi
+done
+[ "$gate_main" = 1 ] || exit 0
+
+cd "$LIVE" || exit 1
+if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+  echo "PRE-PUSH: BLOCKED - live repo has uncommitted changes, so the check would not match what is pushed"
+  exit 1
+fi
+
+ver=$(python3 -c "import json;print(json.load(open('app/version.json'))['v'])")
+python3 - "$ver" <<'PY' || { echo "PRE-PUSH: BLOCKED - version $ver is older than 1.23.146"; exit 1; }
+import sys
+v=tuple(int(x) for x in sys.argv[1].split('.'))
+sys.exit(0 if v >= (1,23,146) else 1)
+PY
+
+if ! grep -q 'z-index:320' app/mod/wc-form.js; then
+  echo "PRE-PUSH: BLOCKED - AI Form Check stacking fix (z-index 320) is missing"
+  exit 1
+fi
+
+BASE=http://127.0.0.1:18794
+if ! curl -s -o /dev/null "$BASE/app/version.json"; then
+  (cd "$LIVE" && nohup python3 -m http.server 18794 --bind 127.0.0.1 >/tmp/srv18794.log 2>&1 &)
+  sleep 1
+fi
+served=$(curl -s "$BASE/app/version.json?nc=$RANDOM")
+want=$(cat app/version.json)
+if [ "$served" != "$want" ]; then
+  echo "PRE-PUSH: BLOCKED - local server serves $served but repo has $want"
+  exit 1
+fi
+
+echo "PRE-PUSH: running flicker gate on $ver before push to main"
+if ! WC_DEPLOY_LOCK_HELD=1 bash "$LIVE/tools/deploy-gate.sh" "$BASE"; then
+  echo "PRE-PUSH: BLOCKED by flicker gate - not pushed"
+  exit 1
+fi
+echo "PRE-PUSH: gate passed"
+exit 0
