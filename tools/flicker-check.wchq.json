@@ -1,0 +1,8 @@
+{
+  "base": "https://www.weightclassonline.com.au",
+  "roles": {
+    "coach": {"path": "/app/index.html", "seed_state": "/workspace/wc-share-work/coach.state.json", "myapp": true},
+    "solo": {"path": "/app/client.html?solo=1&c=jeAqPRU-0vzPRjtOTppAnKKav8H21fVe", "seed_state": "/workspace/pp380/credslive/solo.json"},
+    "client": {"url_file": "/workspace/pp368/qa/client-url.txt"}
+  }
+}
