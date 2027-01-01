@@ -1,1 +1,1 @@
-window['WC_MOD_ping']={'ok':0x1,'name':'ping'};
+window.WC_MOD_ping={ok:1,name:"ping"};
